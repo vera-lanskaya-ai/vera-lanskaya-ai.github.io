@@ -50,6 +50,18 @@ const WORKS = [
     "desc": "Образ 2: модель поправляет бордовые перчатки."
   },
   {
+    "id": 53,
+    "aspect": 0.5625,
+    "type": "video",
+    "file": "works/sela-lift.mp4",
+    "poster": "works/sela-lift-cover.jpg",
+    "title": "Sela. Смена образов в лифте",
+    "category": "Fashion / концепт рекламы",
+    "year": 2026,
+    "desc": "Героиня меняет образы при открытии дверей лифта. Концепт, заказа не было.",
+    "controls": true
+  },
+  {
     "id": 33,
     "aspect": 0.5625,
     "type": "video",
@@ -59,6 +71,18 @@ const WORKS = [
     "category": "Fashion",
     "year": 2026,
     "desc": "Образ 4: улыбка и поворот головы у бархатной шторы."
+  },
+  {
+    "id": 54,
+    "aspect": 0.5625,
+    "type": "video",
+    "file": "works/sela-car.mp4",
+    "poster": "works/sela-car-cover.jpg",
+    "title": "Sela. Образы у машины",
+    "category": "Fashion / концепт рекламы",
+    "year": 2026,
+    "desc": "Зонт раскрывается — и героиня появляется в новом образе у машины. Концепт, заказа не было.",
+    "controls": true
   },
   {
     "id": 17,
