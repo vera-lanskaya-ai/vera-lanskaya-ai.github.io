@@ -85,6 +85,18 @@ const WORKS = [
     "controls": true
   },
   {
+    "id": 55,
+    "aspect": 0.5625,
+    "type": "video",
+    "file": "works/chanel-n5-paper-world.mp4",
+    "poster": "works/chanel-n5-paper-world-cover.jpg",
+    "title": "CHANEL N°5. Бумажный мир",
+    "category": "Парфюмерия / концепт рекламы",
+    "year": 2026,
+    "desc": "Флакон CHANEL N°5 в бумажном мире: зимний Париж, подарочная коробка и сад камелий. Концепт, заказа не было.",
+    "controls": true
+  },
+  {
     "id": 17,
     "aspect": 0.8,
     "type": "image",
