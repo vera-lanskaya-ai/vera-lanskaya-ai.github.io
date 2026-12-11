@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <!-- Geist и Literata: оба с кириллицей (css2 API отдаёт все подмножества, браузер берёт нужные) -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Literata:ital,wght@0,300..500;1,300..500&display=swap">
-<link rel="stylesheet" href="styles.css?v=38">
+<link rel="stylesheet" href="styles.css?v=41">
 <script type="importmap">
 {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}
 </script>
@@ -60,9 +60,14 @@
 <nav class="dock" id="dock" aria-label="Навигация">
   <a class="dock-wm" href="#gallery">VERA.AI</a>
   <i class="dv"></i>
-  <a class="tab" data-view="gallery" href="#gallery"><span class="tl">Галерея</span><span class="tn">1</span></a>
-  <a class="tab" data-view="projects" href="#projects"><span class="tl">Работы</span><span class="tn">2</span></a>
-  <a class="tab" data-view="about" href="#about"><span class="tl">Обо мне</span><span class="tn">3</span></a>
+  <a class="tab" data-view="gallery" href="#gallery">Галерея</a>
+  <i class="dv"></i>
+  <a class="tab tab-work" data-view="projects" data-block="ad" href="#projects/ad">Реклама</a>
+  <a class="tab tab-work" data-view="projects" data-block="cinema" href="#projects/cinema">Кино</a>
+  <a class="tab tab-work" data-view="projects" data-block="fashion" href="#projects/fashion">Fashion</a>
+  <a class="tab tab-work" data-view="projects" data-block="characters" href="#projects/characters">Персонажи</a>
+  <i class="dv"></i>
+  <a class="tab" data-view="about" href="#about">Обо мне</a>
   <i class="dv"></i>
   <button class="menu-btn" id="menu-btn" type="button" aria-label="Меню" aria-expanded="false"><i></i></button>
 </nav>
@@ -74,6 +79,6 @@
   <p class="disc">Все люди и сцены на сайте созданы нейросетью.</p>
 </div>
 
-<script type="module" src="app.js?v=42"></script>
+<script type="module" src="app.js?v=45"></script>
 </body>
 </html>

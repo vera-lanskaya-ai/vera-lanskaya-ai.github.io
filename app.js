@@ -14,8 +14,10 @@ const INSTAGRAM_URL = 'https://www.instagram.com/vera.lanskaya.ai/';
    type: 'video' (нужны NN.mp4 + постер NN.jpg) или 'image' (только NN.jpg)
    ===================================================================== */
 const WORKS = [
+  /* ---- РЕКЛАМА ---- */
   {
     "id": 40,
+    "block": "ad",
     "aspect": 0.5625,
     "type": "video",
     "file": "works/miuz-diamonds.mp4",
@@ -28,6 +30,7 @@ const WORKS = [
   },
   {
     "id": 39,
+    "block": "ad",
     "aspect": 0.5625,
     "type": "video",
     "file": "works/darling-ines-grwm.mp4",
@@ -39,18 +42,8 @@ const WORKS = [
     "controls": true
   },
   {
-    "id": 32,
-    "aspect": 0.5625,
-    "type": "video",
-    "file": "works/fashion-gloves.mp4",
-    "poster": "works/fashion-gloves-cover-v2.jpg",
-    "title": "Лукбук. Перчатки в движении",
-    "category": "Fashion",
-    "year": 2026,
-    "desc": "Образ 2: модель поправляет бордовые перчатки."
-  },
-  {
     "id": 53,
+    "block": "ad",
     "aspect": 0.5625,
     "type": "video",
     "file": "works/sela-lift.mp4",
@@ -62,18 +55,8 @@ const WORKS = [
     "controls": true
   },
   {
-    "id": 33,
-    "aspect": 0.5625,
-    "type": "video",
-    "file": "works/fashion-feathers.mp4",
-    "poster": "works/fashion-feathers-cover-v2.jpg",
-    "title": "Лукбук. Красные перья в движении",
-    "category": "Fashion",
-    "year": 2026,
-    "desc": "Образ 4: улыбка и поворот головы у бархатной шторы."
-  },
-  {
     "id": 54,
+    "block": "ad",
     "aspect": 0.5625,
     "type": "video",
     "file": "works/sela-car.mp4",
@@ -86,6 +69,7 @@ const WORKS = [
   },
   {
     "id": 55,
+    "block": "ad",
     "aspect": 0.5625,
     "type": "video",
     "file": "works/chanel-n5-paper-world.mp4",
@@ -97,29 +81,8 @@ const WORKS = [
     "controls": true
   },
   {
-    "id": 17,
-    "aspect": 0.8,
-    "type": "image",
-    "file": "works/17.jpg",
-    "poster": "works/17.jpg",
-    "title": "Лукбук. Образ 1",
-    "category": "Fashion",
-    "year": 2026,
-    "desc": "Фэшн-лукбук: одна модель в разных образах."
-  },
-  {
-    "id": 19,
-    "aspect": 0.8,
-    "type": "image",
-    "file": "works/19.jpg",
-    "poster": "works/19.jpg",
-    "title": "Лукбук. Образ 3",
-    "category": "Fashion",
-    "year": 2026,
-    "desc": "Третий образ лукбука в той же студии и с той же моделью."
-  },
-  {
     "id": 35,
+    "block": "ad",
     "aspect": 0.5625,
     "type": "video",
     "file": "works/bag-lift.mp4",
@@ -131,6 +94,7 @@ const WORKS = [
   },
   {
     "id": 48,
+    "block": "ad",
     "aspect": 0.5625,
     "type": "video",
     "file": "works/bags-rail-walk.mp4",
@@ -143,6 +107,7 @@ const WORKS = [
   },
   {
     "id": 49,
+    "block": "ad",
     "aspect": 0.5625,
     "type": "video",
     "file": "works/bag-burgundy-lift.mp4",
@@ -155,6 +120,7 @@ const WORKS = [
   },
   {
     "id": 50,
+    "block": "ad",
     "aspect": 0.5625,
     "type": "video",
     "file": "works/bag-walk-close.mp4",
@@ -167,6 +133,7 @@ const WORKS = [
   },
   {
     "id": 36,
+    "block": "ad",
     "aspect": 0.558125,
     "type": "image",
     "file": "works/bag-backstage.jpg",
@@ -177,186 +144,84 @@ const WORKS = [
     "desc": "Бордовая сумка в кадре с двумя героинями. Концепт, заказа не было."
   },
   {
-    "id": 18,
-    "aspect": 0.8,
+    "id": 20,
+    "block": "ad",
+    "aspect": 0.56,
     "type": "image",
-    "file": "works/18.jpg",
-    "poster": "works/18.jpg",
-    "title": "Лукбук. Образ 2",
-    "category": "Fashion",
+    "file": "works/20.jpg",
+    "poster": "works/20.jpg",
+    "title": "Героиня рекламы Sela",
+    "category": "Концепт рекламы",
     "year": 2026,
-    "desc": "Детали образа: ткань, перчатки и свет как на студийной съёмке."
+    "desc": "Героиня для рекламного концепта бренда одежды. Концепт, заказа не было."
   },
   {
-    "id": 34,
-    "aspect": 0.74625,
-    "type": "image",
-    "file": "works/fashion-look6-detail.jpg",
-    "poster": "works/fashion-look6-detail.jpg",
-    "title": "Лукбук. Образ 6, деталь",
-    "category": "Fashion",
-    "year": 2026,
-    "desc": "Бордовый мех, четыре пуговицы и фактура сумки крупным планом."
-  },
-  {
-    "id": 23,
-    "aspect": 0.7466666666666667,
-    "type": "image",
-    "file": "works/23.jpg",
-    "poster": "works/23.jpg",
-    "title": "Лукбук. Образ 4",
-    "category": "Fashion",
-    "year": 2026,
-    "desc": "Корсет, юбка-облако и красные перья. Та же модель, другой образ."
-  },
-  {
-    "id": 24,
-    "aspect": 0.7466666666666667,
-    "type": "image",
-    "file": "works/24.jpg",
-    "poster": "works/24.jpg",
-    "title": "Лукбук. Образ 4, в три четверти",
-    "category": "Fashion",
-    "year": 2026,
-    "desc": "Тот же образ с другого ракурса: лицо и платье не меняются."
-  },
-  {
-    "id": 25,
-    "aspect": 0.7466666666666667,
-    "type": "image",
-    "file": "works/25.jpg",
-    "poster": "works/25.jpg",
-    "title": "Лукбук. Образ 4 в полный рост",
-    "category": "Fashion",
-    "year": 2026,
-    "desc": "Полный рост у бархатной шторы, с сапогами и сеткой."
-  },
-  {
-    "id": 26,
-    "aspect": 0.7466666666666667,
-    "type": "image",
-    "file": "works/26.jpg",
-    "poster": "works/26.jpg",
-    "title": "Лукбук. Образ 4, спина",
-    "category": "Fashion",
-    "year": 2026,
-    "desc": "Вид со спины: шнуровка корсета и перья на руках."
-  },
-  {
-    "id": 27,
-    "aspect": 0.7466666666666667,
-    "type": "image",
-    "file": "works/27.jpg",
-    "poster": "works/27.jpg",
-    "title": "Лукбук. Образ 5",
-    "category": "Fashion",
-    "year": 2026,
-    "desc": "Розовый корсет с жемчугом и пышные рукава. Новый образ той же модели."
-  },
-  {
-    "id": 28,
-    "aspect": 0.7466666666666667,
-    "type": "image",
-    "file": "works/28.jpg",
-    "poster": "works/28.jpg",
-    "title": "Лукбук. Образ 5, в три четверти",
-    "category": "Fashion",
-    "year": 2026,
-    "desc": "Поворот к залу и улыбка: образ в движении."
-  },
-  {
-    "id": 29,
-    "aspect": 0.7466666666666667,
-    "type": "image",
-    "file": "works/29.jpg",
-    "poster": "works/29.jpg",
-    "title": "Лукбук. Образ 5 в полный рост",
-    "category": "Fashion",
-    "year": 2026,
-    "desc": "Полный рост у колонны: гольфы и балетки с лентами."
-  },
-  {
-    "id": 30,
-    "aspect": 0.7466666666666667,
-    "type": "image",
-    "file": "works/30.jpg",
-    "poster": "works/30.jpg",
-    "title": "Лукбук. Образ 5, спина",
-    "category": "Fashion",
-    "year": 2026,
-    "desc": "Шнуровка корсета и взгляд через плечо."
-  },
-  {
-    "id": 31,
-    "aspect": 0.7466666666666667,
-    "type": "image",
-    "file": "works/31.jpg",
-    "poster": "works/31.jpg",
-    "title": "Лукбук. Образ 5, деталь",
-    "category": "Fashion",
-    "year": 2026,
-    "desc": "Крупно: нити жемчуга, косточки корсета, фактура ткани."
-  },
-  {
-    "id": 51,
-    "aspect": 1.7843137254901962,
-    "type": "image",
-    "file": "works/ben-portrait.jpg",
-    "poster": "works/ben-portrait.jpg",
-    "title": "Бен. Столик на двоих",
-    "category": "ИИ-персонаж",
-    "year": 2026,
-    "desc": "Персонаж проекта «Столик на двоих». Крупный план в кафе."
-  },
-  {
-    "id": 52,
-    "aspect": 1.7843137254901962,
-    "type": "image",
-    "file": "works/nora-portrait.jpg",
-    "poster": "works/nora-portrait.jpg",
-    "title": "Нора. Столик на двоих",
-    "category": "ИИ-персонаж",
-    "year": 2026,
-    "desc": "Персонаж проекта «Столик на двоих». Крупный план в кафе."
-  },
-  {
-    "id": 43,
-    "aspect": 0.557632398753894,
-    "type": "video",
-    "file": "works/vasilisa-turn-fast.mp4",
-    "poster": "works/vasilisa-full-v9.jpg",
-    "title": "Василиса. Полный рост",
-    "category": "ИИ-персонаж",
-    "year": 2026,
-    "desc": "Персонаж проекта «Сыскная изба»: поворот в полный рост, движение и детали костюма.",
-    "controls": true
-  },
-  {
-    "id": 44,
-    "aspect": 0.7472924187725631,
-    "type": "video",
-    "file": "works/koshchei-turn-fast.mp4",
-    "poster": "works/koshchei-full-v6.jpg",
-    "title": "Кощей. Полный рост",
-    "category": "ИИ-персонаж",
-    "year": 2026,
-    "desc": "Персонаж проекта «Сыскная изба»: поворот в полный рост, движение и детали костюма.",
-    "controls": true
-  },
-  {
-    "id": 47,
+    "id": 6,
+    "block": "ad",
     "aspect": 0.5625,
     "type": "video",
-    "file": "works/vasilisa-koshchei-sled.mp4",
-    "poster": "works/vasilisa-koshchei-sled-cover.jpg",
-    "title": "Василиса и Кощей. Санки",
-    "category": "Сюжетный ролик",
+    "file": "works/06.mp4",
+    "poster": "works/06.jpg",
+    "title": "Собирайся со мной",
+    "category": "UGC-ролик",
     "year": 2026,
-    "desc": "Василиса и Кощей мчатся на санях по зимнему городу. Полный ролик с музыкой и репликами.",
+    "desc": "Ролик в формате «собирайся со мной»: героиня говорит в камеру."
+  },
+
+  /* ---- КИНО ---- */
+  {
+    "id": 56,
+    "block": "cinema",
+    "aspect": 0.5625,
+    "type": "video",
+    "file": "works/kogo-zhdut-doma.mp4",
+    "poster": "works/kogo-zhdut-doma-cover.jpg",
+    "title": "Кого ждут дома",
+    "category": "Короткометражный фильм",
+    "year": 2026,
+    "desc": "Две незнакомки на зимней улице 1992 года. Новогодний короткометражный фильм с музыкой и репликами.",
     "controls": true
+  },
+  {
+    "id": 59,
+    "block": "cinema",
+    "aspect": 0.5625,
+    "type": "video",
+    "file": "works/semeynye-tsennosti.mp4",
+    "poster": "works/semeynye-tsennosti-cover.jpg",
+    "title": "Семейные ценности",
+    "category": "Короткометражный фильм",
+    "year": 2026,
+    "desc": "Новогодний ужин в старом особняке, кот Герцог и семейный тост. Полный фильм с репликами и музыкой.",
+    "controls": true
+  },
+  {
+    "id": 60,
+    "block": "cinema",
+    "aspect": 0.5581395348837209,
+    "type": "image",
+    "file": "works/semeynye-tsennosti-toast.jpg",
+    "poster": "works/semeynye-tsennosti-toast.jpg",
+    "title": "Семейные ценности. Тост у камина",
+    "category": "Кадр из фильма",
+    "year": 2026,
+    "desc": "Кадр из фильма «Семейные ценности»: Аделаида у камина и племянник с бокалом."
+  },
+  {
+    "id": 62,
+    "block": "cinema",
+    "aspect": 0.5581395348837209,
+    "type": "image",
+    "file": "works/vysokaya-kukhnya-table.jpg",
+    "poster": "works/vysokaya-kukhnya-table.jpg",
+    "title": "Высокая кухня. За столиком",
+    "category": "Кадр из фильма",
+    "year": 2026,
+    "desc": "Кадр из фильма «Высокая кухня»: шеф Виктор перед гостем в ресторане."
   },
   {
     "id": 45,
+    "block": "cinema",
     "aspect": 1.7777777777777777,
     "type": "video",
     "file": "works/posledniy-mandarin-preview.mp4",
@@ -369,6 +234,7 @@ const WORKS = [
   },
   {
     "id": 46,
+    "block": "cinema",
     "aspect": 1.7777777777777777,
     "type": "video",
     "file": "works/odinochestvo-preview.mp4",
@@ -380,139 +246,21 @@ const WORKS = [
     "controls": true
   },
   {
-    "id": 37,
-    "aspect": 0.746268656716418,
-    "type": "image",
-    "file": "works/vasilisa-portrait-v6.jpg",
-    "poster": "works/vasilisa-portrait-v6.jpg",
-    "title": "Василиса. Зимний портрет",
-    "category": "ИИ-персонаж",
-    "year": 2026,
-    "desc": "Героиня «Сыскной избы»: изумрудная парча, лисий мех и жемчуг."
-  },
-  {
-    "id": 38,
-    "aspect": 0.75,
-    "type": "image",
-    "file": "works/koshchei-portrait-v5.jpg",
-    "poster": "works/koshchei-portrait-v5.jpg",
-    "title": "Кощей. Зимний портрет",
-    "category": "ИИ-персонаж",
-    "year": 2026,
-    "desc": "Герой «Сыскной избы»: серебристые волосы, чёрный плащ и светлый меховой воротник."
-  },
-  {
-    "id": 13,
+    "id": 47,
+    "block": "cinema",
     "aspect": 0.5625,
     "type": "video",
-    "file": "works/13.mp4",
-    "poster": "works/13.jpg",
-    "title": "Мия у зеркала",
-    "category": "Fashion / beauty",
+    "file": "works/vasilisa-koshchei-sled.mp4",
+    "poster": "works/vasilisa-koshchei-sled-cover.jpg",
+    "title": "Василиса и Кощей. Санки",
+    "category": "Сюжетный ролик",
     "year": 2026,
-    "desc": "Beauty-сцена у зеркала: кожа, свет и кружево."
-  },
-  {
-    "id": 21,
-    "aspect": 0.8,
-    "type": "image",
-    "file": "works/21.jpg",
-    "poster": "works/21.jpg",
-    "title": "Мия. Улица",
-    "category": "ИИ-персонаж",
-    "year": 2026,
-    "desc": "Мия с зонтом на улице. Та же девушка, что и у зеркала."
-  },
-  {
-    "id": 22,
-    "aspect": 0.8,
-    "type": "image",
-    "file": "works/22.jpg",
-    "poster": "works/22.jpg",
-    "title": "Мия. Портрет",
-    "category": "ИИ-персонаж",
-    "year": 2026,
-    "desc": "Крупный портрет Мии в очках и галстуке."
-  },
-  {
-    "id": 20,
-    "aspect": 0.56,
-    "type": "image",
-    "file": "works/20.jpg",
-    "poster": "works/20.jpg",
-    "title": "Героиня рекламы Sela",
-    "category": "Концепт рекламы",
-    "year": 2026,
-    "desc": "Героиня для рекламного концепта бренда одежды. Концепт, заказа не было."
-  },
-  {
-    "id": 1,
-    "aspect": 0.5625,
-    "type": "video",
-    "file": "works/01.mp4",
-    "poster": "works/01.jpg",
-    "title": "Рита. Первый снег",
-    "category": "ИИ-героиня",
-    "year": 2026,
-    "desc": "Серия про Риту: за окном первый снег, сюжет на 25 секунд."
-  },
-  {
-    "id": 3,
-    "aspect": 0.5625,
-    "type": "video",
-    "file": "works/03.mp4",
-    "poster": "works/03.jpg",
-    "title": "Рита в образе",
-    "category": "ИИ-героиня",
-    "year": 2026,
-    "desc": "Праздничный образ Риты: красные сапоги, кокошник и бархатный диван."
-  },
-  {
-    "id": 4,
-    "aspect": 0.5625,
-    "type": "video",
-    "file": "works/04.mp4",
-    "poster": "works/04.jpg",
-    "title": "Рита с семьёй",
-    "category": "ИИ-героиня",
-    "year": 2026,
-    "desc": "Рита с детьми на том же диване. Лицо не «плывёт» от кадра к кадру."
-  },
-  {
-    "id": 5,
-    "aspect": 0.5625,
-    "type": "video",
-    "file": "works/05.mp4",
-    "poster": "works/05.jpg",
-    "title": "Рита. Прогулка",
-    "category": "ИИ-героиня",
-    "year": 2026,
-    "desc": "Рита идёт по квартире: живое движение, лицо не меняется."
-  },
-  {
-    "id": 6,
-    "aspect": 0.5625,
-    "type": "video",
-    "file": "works/06.mp4",
-    "poster": "works/06.jpg",
-    "title": "Собирайся со мной",
-    "category": "UGC-ролик",
-    "year": 2026,
-    "desc": "Ролик в формате «собирайся со мной»: героиня говорит в камеру."
-  },
-  {
-    "id": 7,
-    "aspect": 0.5625,
-    "type": "video",
-    "file": "works/07.mp4",
-    "poster": "works/07.jpg",
-    "title": "Лиза говорит",
-    "category": "Говорящий персонаж",
-    "year": 2026,
-    "desc": "ИИ-героиня говорит на русском: губы попадают в слова."
+    "desc": "Василиса и Кощей мчатся на санях по зимнему городу. Полный ролик с музыкой и репликами.",
+    "controls": true
   },
   {
     "id": 8,
+    "block": "cinema",
     "aspect": 0.5625,
     "type": "video",
     "file": "works/08.mp4",
@@ -524,6 +272,7 @@ const WORKS = [
   },
   {
     "id": 10,
+    "block": "cinema",
     "aspect": 0.5625,
     "type": "video",
     "file": "works/10.mp4",
@@ -534,18 +283,8 @@ const WORKS = [
     "desc": "Комедийный персонаж: одна и та же бабуля в каждой сцене."
   },
   {
-    "id": 11,
-    "aspect": 1.7777777777777777,
-    "type": "video",
-    "file": "works/11.mp4",
-    "poster": "works/11.jpg",
-    "title": "Вера. Лист персонажа",
-    "category": "Персонаж",
-    "year": 2026,
-    "desc": "Видео-лист персонажа: героиня в разных ракурсах до съёмки сцен."
-  },
-  {
     "id": 12,
+    "block": "cinema",
     "aspect": 2.335766423357664,
     "type": "video",
     "file": "works/12.mp4",
@@ -554,6 +293,456 @@ const WORKS = [
     "category": "ИИ-фильм",
     "year": 2025,
     "desc": "Мультфильм на 40 секунд, от сценария до монтажа."
+  },
+
+  /* ---- FASHION ---- */
+  {
+    "id": 32,
+    "block": "fashion",
+    "aspect": 0.5625,
+    "type": "video",
+    "file": "works/fashion-gloves.mp4",
+    "poster": "works/fashion-gloves-cover-v2.jpg",
+    "title": "Лукбук. Перчатки в движении",
+    "category": "Fashion",
+    "year": 2026,
+    "desc": "Образ 2: модель поправляет бордовые перчатки."
+  },
+  {
+    "id": 33,
+    "block": "fashion",
+    "aspect": 0.5625,
+    "type": "video",
+    "file": "works/fashion-feathers.mp4",
+    "poster": "works/fashion-feathers-cover-v2.jpg",
+    "title": "Лукбук. Красные перья в движении",
+    "category": "Fashion",
+    "year": 2026,
+    "desc": "Образ 4: улыбка и поворот головы у бархатной шторы."
+  },
+  {
+    "id": 17,
+    "block": "fashion",
+    "aspect": 0.8,
+    "type": "image",
+    "file": "works/17.jpg",
+    "poster": "works/17.jpg",
+    "title": "Лукбук. Образ 1",
+    "category": "Fashion",
+    "year": 2026,
+    "desc": "Фэшн-лукбук: одна модель в разных образах."
+  },
+  {
+    "id": 19,
+    "block": "fashion",
+    "aspect": 0.8,
+    "type": "image",
+    "file": "works/19.jpg",
+    "poster": "works/19.jpg",
+    "title": "Лукбук. Образ 3",
+    "category": "Fashion",
+    "year": 2026,
+    "desc": "Третий образ лукбука в той же студии и с той же моделью."
+  },
+  {
+    "id": 18,
+    "block": "fashion",
+    "aspect": 0.8,
+    "type": "image",
+    "file": "works/18.jpg",
+    "poster": "works/18.jpg",
+    "title": "Лукбук. Образ 2",
+    "category": "Fashion",
+    "year": 2026,
+    "desc": "Детали образа: ткань, перчатки и свет как на студийной съёмке."
+  },
+  {
+    "id": 34,
+    "block": "fashion",
+    "aspect": 0.74625,
+    "type": "image",
+    "file": "works/fashion-look6-detail.jpg",
+    "poster": "works/fashion-look6-detail.jpg",
+    "title": "Лукбук. Образ 6, деталь",
+    "category": "Fashion",
+    "year": 2026,
+    "desc": "Бордовый мех, четыре пуговицы и фактура сумки крупным планом."
+  },
+  {
+    "id": 23,
+    "block": "fashion",
+    "aspect": 0.7466666666666667,
+    "type": "image",
+    "file": "works/23.jpg",
+    "poster": "works/23.jpg",
+    "title": "Лукбук. Образ 4",
+    "category": "Fashion",
+    "year": 2026,
+    "desc": "Корсет, юбка-облако и красные перья. Та же модель, другой образ."
+  },
+  {
+    "id": 24,
+    "block": "fashion",
+    "aspect": 0.7466666666666667,
+    "type": "image",
+    "file": "works/24.jpg",
+    "poster": "works/24.jpg",
+    "title": "Лукбук. Образ 4, в три четверти",
+    "category": "Fashion",
+    "year": 2026,
+    "desc": "Тот же образ с другого ракурса: лицо и платье не меняются."
+  },
+  {
+    "id": 25,
+    "block": "fashion",
+    "aspect": 0.7466666666666667,
+    "type": "image",
+    "file": "works/25.jpg",
+    "poster": "works/25.jpg",
+    "title": "Лукбук. Образ 4 в полный рост",
+    "category": "Fashion",
+    "year": 2026,
+    "desc": "Полный рост у бархатной шторы, с сапогами и сеткой."
+  },
+  {
+    "id": 26,
+    "block": "fashion",
+    "aspect": 0.7466666666666667,
+    "type": "image",
+    "file": "works/26.jpg",
+    "poster": "works/26.jpg",
+    "title": "Лукбук. Образ 4, спина",
+    "category": "Fashion",
+    "year": 2026,
+    "desc": "Вид со спины: шнуровка корсета и перья на руках."
+  },
+  {
+    "id": 27,
+    "block": "fashion",
+    "aspect": 0.7466666666666667,
+    "type": "image",
+    "file": "works/27.jpg",
+    "poster": "works/27.jpg",
+    "title": "Лукбук. Образ 5",
+    "category": "Fashion",
+    "year": 2026,
+    "desc": "Розовый корсет с жемчугом и пышные рукава. Новый образ той же модели."
+  },
+  {
+    "id": 28,
+    "block": "fashion",
+    "aspect": 0.7466666666666667,
+    "type": "image",
+    "file": "works/28.jpg",
+    "poster": "works/28.jpg",
+    "title": "Лукбук. Образ 5, в три четверти",
+    "category": "Fashion",
+    "year": 2026,
+    "desc": "Поворот к залу и улыбка: образ в движении."
+  },
+  {
+    "id": 29,
+    "block": "fashion",
+    "aspect": 0.7466666666666667,
+    "type": "image",
+    "file": "works/29.jpg",
+    "poster": "works/29.jpg",
+    "title": "Лукбук. Образ 5 в полный рост",
+    "category": "Fashion",
+    "year": 2026,
+    "desc": "Полный рост у колонны: гольфы и балетки с лентами."
+  },
+  {
+    "id": 30,
+    "block": "fashion",
+    "aspect": 0.7466666666666667,
+    "type": "image",
+    "file": "works/30.jpg",
+    "poster": "works/30.jpg",
+    "title": "Лукбук. Образ 5, спина",
+    "category": "Fashion",
+    "year": 2026,
+    "desc": "Шнуровка корсета и взгляд через плечо."
+  },
+  {
+    "id": 31,
+    "block": "fashion",
+    "aspect": 0.7466666666666667,
+    "type": "image",
+    "file": "works/31.jpg",
+    "poster": "works/31.jpg",
+    "title": "Лукбук. Образ 5, деталь",
+    "category": "Fashion",
+    "year": 2026,
+    "desc": "Крупно: нити жемчуга, косточки корсета, фактура ткани."
+  },
+  {
+    "id": 13,
+    "block": "fashion",
+    "aspect": 0.5625,
+    "type": "video",
+    "file": "works/13.mp4",
+    "poster": "works/13.jpg",
+    "title": "Мия у зеркала",
+    "category": "Fashion / beauty",
+    "year": 2026,
+    "desc": "Beauty-сцена у зеркала: кожа, свет и кружево."
+  },
+
+  /* ---- ПЕРСОНАЖИ ---- */
+  {
+    "id": 57,
+    "block": "characters",
+    "aspect": 0.5607476635514018,
+    "type": "image",
+    "file": "works/kogo-zhdut-doma-brunette.jpg",
+    "poster": "works/kogo-zhdut-doma-brunette.jpg",
+    "title": "Брюнетка. Кого ждут дома",
+    "category": "ИИ-персонаж",
+    "year": 2026,
+    "desc": "Героиня фильма «Кого ждут дома» (1992): зимняя улица и портрет в естественном свете."
+  },
+  {
+    "id": 58,
+    "block": "characters",
+    "aspect": 0.5607476635514018,
+    "type": "image",
+    "file": "works/kogo-zhdut-doma-blonde.jpg",
+    "poster": "works/kogo-zhdut-doma-blonde.jpg",
+    "title": "Блондинка. Кого ждут дома",
+    "category": "ИИ-персонаж",
+    "year": 2026,
+    "desc": "Вторая героиня фильма «Кого ждут дома» (1992): зимняя улица и крупный портрет."
+  },
+  {
+    "id": 64,
+    "block": "characters",
+    "aspect": 0.5607476635514018,
+    "type": "image",
+    "file": "works/semeynye-tsennosti-adelaida.jpg",
+    "poster": "works/semeynye-tsennosti-adelaida.jpg",
+    "title": "Аделаида. Семейные ценности",
+    "category": "ИИ-персонаж",
+    "year": 2026,
+    "desc": "Героиня фильма «Семейные ценности»: хозяйка особняка в изумрудном бархате и жемчуге."
+  },
+  {
+    "id": 65,
+    "block": "characters",
+    "aspect": 0.5607476635514018,
+    "type": "image",
+    "file": "works/semeynye-tsennosti-eduard.jpg",
+    "poster": "works/semeynye-tsennosti-eduard.jpg",
+    "title": "Эдуард. Семейные ценности",
+    "category": "ИИ-персонаж",
+    "year": 2026,
+    "desc": "Герой фильма «Семейные ценности»: племянник на новогоднем ужине."
+  },
+  {
+    "id": 61,
+    "block": "characters",
+    "aspect": 0.5607476635514018,
+    "type": "image",
+    "file": "works/semeynye-tsennosti-cat.jpg",
+    "poster": "works/semeynye-tsennosti-cat.jpg",
+    "title": "Кот Герцог. Семейные ценности",
+    "category": "ИИ-персонаж",
+    "year": 2026,
+    "desc": "Персонаж фильма «Семейные ценности»: серый персидский кот Герцог с бордовым бантом."
+  },
+  {
+    "id": 63,
+    "block": "characters",
+    "aspect": 0.5607476635514018,
+    "type": "image",
+    "file": "works/vysokaya-kukhnya-chef.jpg",
+    "poster": "works/vysokaya-kukhnya-chef.jpg",
+    "title": "Шеф Виктор. Высокая кухня",
+    "category": "ИИ-персонаж",
+    "year": 2026,
+    "desc": "Персонаж фильма «Высокая кухня»: портрет шеф-повара Виктора в тёмном зале."
+  },
+  {
+    "id": 66,
+    "block": "characters",
+    "aspect": 0.5607476635514018,
+    "type": "image",
+    "file": "works/vysokaya-kukhnya-max.jpg",
+    "poster": "works/vysokaya-kukhnya-max.jpg",
+    "title": "Макс. Высокая кухня",
+    "category": "ИИ-персонаж",
+    "year": 2026,
+    "desc": "Персонаж фильма «Высокая кухня»: фуд-блогер в горчичном пиджаке."
+  },
+  {
+    "id": 51,
+    "block": "characters",
+    "aspect": 1.7843137254901962,
+    "type": "image",
+    "file": "works/ben-portrait.jpg",
+    "poster": "works/ben-portrait.jpg",
+    "title": "Бен. Столик на двоих",
+    "category": "ИИ-персонаж",
+    "year": 2026,
+    "desc": "Персонаж проекта «Столик на двоих». Крупный план в кафе."
+  },
+  {
+    "id": 52,
+    "block": "characters",
+    "aspect": 1.7843137254901962,
+    "type": "image",
+    "file": "works/nora-portrait.jpg",
+    "poster": "works/nora-portrait.jpg",
+    "title": "Нора. Столик на двоих",
+    "category": "ИИ-персонаж",
+    "year": 2026,
+    "desc": "Персонаж проекта «Столик на двоих». Крупный план в кафе."
+  },
+  {
+    "id": 43,
+    "block": "characters",
+    "aspect": 0.557632398753894,
+    "type": "video",
+    "file": "works/vasilisa-turn-fast.mp4",
+    "poster": "works/vasilisa-full-v9.jpg",
+    "title": "Василиса. Полный рост",
+    "category": "ИИ-персонаж",
+    "year": 2026,
+    "desc": "Персонаж проекта «Сыскная изба»: поворот в полный рост, движение и детали костюма.",
+    "controls": true
+  },
+  {
+    "id": 44,
+    "block": "characters",
+    "aspect": 0.7472924187725631,
+    "type": "video",
+    "file": "works/koshchei-turn-fast.mp4",
+    "poster": "works/koshchei-full-v6.jpg",
+    "title": "Кощей. Полный рост",
+    "category": "ИИ-персонаж",
+    "year": 2026,
+    "desc": "Персонаж проекта «Сыскная изба»: поворот в полный рост, движение и детали костюма.",
+    "controls": true
+  },
+  {
+    "id": 37,
+    "block": "characters",
+    "aspect": 0.746268656716418,
+    "type": "image",
+    "file": "works/vasilisa-portrait-v6.jpg",
+    "poster": "works/vasilisa-portrait-v6.jpg",
+    "title": "Василиса. Зимний портрет",
+    "category": "ИИ-персонаж",
+    "year": 2026,
+    "desc": "Героиня «Сыскной избы»: изумрудная парча, лисий мех и жемчуг."
+  },
+  {
+    "id": 38,
+    "block": "characters",
+    "aspect": 0.75,
+    "type": "image",
+    "file": "works/koshchei-portrait-v5.jpg",
+    "poster": "works/koshchei-portrait-v5.jpg",
+    "title": "Кощей. Зимний портрет",
+    "category": "ИИ-персонаж",
+    "year": 2026,
+    "desc": "Герой «Сыскной избы»: серебристые волосы, чёрный плащ и светлый меховой воротник."
+  },
+  {
+    "id": 21,
+    "block": "characters",
+    "aspect": 0.8,
+    "type": "image",
+    "file": "works/21.jpg",
+    "poster": "works/21.jpg",
+    "title": "Мия. Улица",
+    "category": "ИИ-персонаж",
+    "year": 2026,
+    "desc": "Мия с зонтом на улице. Та же девушка, что и у зеркала."
+  },
+  {
+    "id": 22,
+    "block": "characters",
+    "aspect": 0.8,
+    "type": "image",
+    "file": "works/22.jpg",
+    "poster": "works/22.jpg",
+    "title": "Мия. Портрет",
+    "category": "ИИ-персонаж",
+    "year": 2026,
+    "desc": "Крупный портрет Мии в очках и галстуке."
+  },
+  {
+    "id": 1,
+    "block": "characters",
+    "aspect": 0.5625,
+    "type": "video",
+    "file": "works/01.mp4",
+    "poster": "works/01.jpg",
+    "title": "Рита. Первый снег",
+    "category": "ИИ-героиня",
+    "year": 2026,
+    "desc": "Серия про Риту: за окном первый снег, сюжет на 25 секунд."
+  },
+  {
+    "id": 3,
+    "block": "characters",
+    "aspect": 0.5625,
+    "type": "video",
+    "file": "works/03.mp4",
+    "poster": "works/03.jpg",
+    "title": "Рита в образе",
+    "category": "ИИ-героиня",
+    "year": 2026,
+    "desc": "Праздничный образ Риты: красные сапоги, кокошник и бархатный диван."
+  },
+  {
+    "id": 4,
+    "block": "characters",
+    "aspect": 0.5625,
+    "type": "video",
+    "file": "works/04.mp4",
+    "poster": "works/04.jpg",
+    "title": "Рита с семьёй",
+    "category": "ИИ-героиня",
+    "year": 2026,
+    "desc": "Рита с детьми на том же диване. Лицо не «плывёт» от кадра к кадру."
+  },
+  {
+    "id": 5,
+    "block": "characters",
+    "aspect": 0.5625,
+    "type": "video",
+    "file": "works/05.mp4",
+    "poster": "works/05.jpg",
+    "title": "Рита. Прогулка",
+    "category": "ИИ-героиня",
+    "year": 2026,
+    "desc": "Рита идёт по квартире: живое движение, лицо не меняется."
+  },
+  {
+    "id": 7,
+    "block": "characters",
+    "aspect": 0.5625,
+    "type": "video",
+    "file": "works/07.mp4",
+    "poster": "works/07.jpg",
+    "title": "Лиза говорит",
+    "category": "Говорящий персонаж",
+    "year": 2026,
+    "desc": "ИИ-героиня говорит на русском: губы попадают в слова."
+  },
+  {
+    "id": 11,
+    "block": "characters",
+    "aspect": 1.7777777777777777,
+    "type": "video",
+    "file": "works/11.mp4",
+    "poster": "works/11.jpg",
+    "title": "Вера. Лист персонажа",
+    "category": "Персонаж",
+    "year": 2026,
+    "desc": "Видео-лист персонажа: героиня в разных ракурсах до съёмки сцен."
   }
 ];
 
@@ -622,15 +811,38 @@ menuBtn.addEventListener('click', e => { e.stopPropagation(); const o = menu.cla
 document.addEventListener('click', e => { if (!menu.contains(e.target)) { menu.classList.remove('open'); menuBtn.classList.remove('open'); } });
 menu.querySelectorAll('a.row').forEach(a => a.addEventListener('click', () => { menu.classList.remove('open'); menuBtn.classList.remove('open'); }));
 
+const BLOCKS = [
+  { key: 'ad', label: 'Реклама' },
+  { key: 'cinema', label: 'Кино' },
+  { key: 'fashion', label: 'Fashion' },
+  { key: 'characters', label: 'Персонажи' }
+];
+
 const views = {};
 let current = null, navId = 0;
-async function go(name) {
+function syncDockTabs(name, block) {
+  document.querySelectorAll('.tab').forEach(t => {
+    const active = name === 'projects'
+      ? (t.dataset.view === 'projects' && t.dataset.block === block)
+      : (t.dataset.view === name);
+    t.classList.toggle('active', active);
+    if (active && t.scrollIntoView) t.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+  });
+}
+async function go(name, block = null) {
   if (!views[name]) name = 'gallery';
-  if (name === current) return;
+  const targetBlock = name === 'projects' ? (block || (views.projects && views.projects.getBlock ? views.projects.getBlock() : 'ad')) : null;
+  if (name === current) {
+    if (name === 'projects' && targetBlock && views.projects.setBlock) {
+      views.projects.setBlock(targetBlock);
+      syncDockTabs(name, targetBlock);
+    }
+    return;
+  }
   const id = ++navId;
   const prev = current ? views[current] : null;
   current = name;
-  document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t.dataset.view === name));
+  syncDockTabs(name, targetBlock);
   if (prev) {
     await new Promise(r => gsap.to(prev.el, { opacity: 0, duration: .35, ease: 'power2.in', onComplete: r }));
     prev.leave(); prev.el.style.visibility = 'hidden';
@@ -639,12 +851,23 @@ async function go(name) {
   const next = views[name];
   try { await next.build(); } catch (e) { console.error(e); }
   if (id !== navId) return;
+  if (name === 'projects' && targetBlock && next.setBlock) {
+    next.setBlock(targetBlock, false);
+    syncDockTabs(name, targetBlock);
+  }
   next.el.style.visibility = 'visible';
   gsap.to(next.el, { opacity: 1, duration: .5, ease: 'power2.out' });
   if (name !== 'gallery') showDock();
   next.enter();
 }
-function route() { go((location.hash || '#gallery').slice(1)); }
+function route() {
+  const raw = (location.hash || '#gallery').slice(1);
+  if (raw.startsWith('projects/')) {
+    const blk = raw.slice('projects/'.length);
+    if (BLOCKS.some(b => b.key === blk)) { go('projects', blk); return; }
+  }
+  go(raw || 'gallery');
+}
 window.addEventListener('hashchange', route);
 
 /* ===================================================================
@@ -1003,25 +1226,25 @@ function createGallery() {
    =================================================================== */
 // Группы (сейчас не показываются, оставлены на будущее). Ключ — id работы из WORKS.
 // Новая работа без группы попадёт в «РАБОТЫ»; можно также добавить поле group в WORKS.
-const GROUP_OF = { 17: 'ЛУКБУК', 18: 'ЛУКБУК', 19: 'ЛУКБУК', 13: 'МИЯ', 21: 'МИЯ', 22: 'МИЯ', 20: 'SELA',
-  1: 'РИТА', 2: 'РИТА', 3: 'РИТА', 4: 'РИТА', 5: 'РИТА', 6: 'РИТА', 7: 'ПЕРСОНАЖИ', 8: 'ПЕРСОНАЖИ', 10: 'ПЕРСОНАЖИ', 11: 'ПЕРСОНАЖИ', 12: 'ФИЛЬМ' };
-
 function createProjects() {
   const el = $('#projects'), bubble = $('#p-bubble'), lb = $('#lb');
   let built = false, running = false, raf = 0, entered = false;
   let W = 1, H = 1, phone = false, maxOff = 0, lastPlayEval = 0;
   let target = 0, offset = 0, prevOff = 0, skewS = 0, vel = 0, lbOpen = false, hovered = null;
+  let activeBlock = 'ad';
   // Фото 18 и 23 повторяют соответствующие видео Инес; остальные ракурсы оставляем.
-  const cards = WORKS.filter(item => ![18, 23].includes(item.id)).map((item, i) => ({ item, i, aspect: 9 / 16, x: 0, y: 0, w: 1, h: 1, fx: 0, o: reduced ? 1 : 0, hs: 1, dim: 1, video: null, play: false,
-    group: item.group || GROUP_OF[item.id] || 'РАБОТЫ' }));
-  
+  const allCards = WORKS.filter(item => ![18, 23].includes(item.id)).map((item, i) => ({
+    item, i, aspect: item.aspect || 9 / 16, x: 0, y: 0, w: 1, h: 1, fx: 0, o: reduced ? 1 : 0, hs: 1, dim: 1,
+    video: null, play: false, block: item.block || 'ad'
+  }));
+  let cards = allCards.filter(c => c.block === activeBlock);
 
   /* ---- DOM ---- */
   function buildDom() {
     el.innerHTML = '';
-    cards.forEach((c, i) => {
+    allCards.forEach((c, i) => {
       const card = document.createElement('div'); card.className = 'pj-card'; c.el = card;
-      const idx = document.createElement('span'); idx.className = 'pj-idx'; idx.textContent = i + 1;
+      const idx = document.createElement('span'); idx.className = 'pj-idx'; idx.textContent = i + 1; c.idxEl = idx;
       const media = document.createElement('div'); media.className = 'pj-media';
       const inn = document.createElement('div'); inn.className = 'pj-in'; c.in = inn;
       const img = document.createElement('img'); img.alt = c.item.title; img.draggable = false; img.src = c.item.poster; c.img = img;
@@ -1031,6 +1254,48 @@ function createProjects() {
       card.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') setHover(c); });
       card.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse' && hovered === c) setHover(null); });
     });
+  }
+
+  function applyBlock(key, animate = true) {
+    if (!BLOCKS.some(b => b.key === key)) key = 'ad';
+    const changed = key !== activeBlock;
+    activeBlock = key;
+    if (lbOpen) closeLB();
+    setHover(null);
+    allCards.forEach(c => gsap.killTweensOf(c));
+    cards = allCards.filter(c => c.block === key);
+    const visibleSet = new Set(cards);
+    allCards.forEach(c => {
+      if (!visibleSet.has(c)) {
+        c.el.style.display = 'none';
+        setPlay(c, false);
+      } else {
+        c.el.style.display = '';
+      }
+    });
+    cards.forEach((c, i) => {
+      c.i = i;
+      c.idxEl.textContent = i + 1;
+    });
+    target = 0; offset = 0; prevOff = 0; vel = 0; skewS = 0; lastPlayEval = 0;
+    layout();
+    if (animate) {
+      entered = true;
+      if (reduced) {
+        cards.forEach(c => { c.fx = 0; c.o = 1; });
+      } else {
+        cards.forEach((c, i) => {
+          c.fx = Math.min(W * .25, 220);
+          c.o = 0;
+          gsap.to(c, { fx: 0, o: 1, duration: .75, ease: 'expo.out', delay: Math.min(i, 8) * .035 });
+        });
+      }
+    } else if (entered && changed) {
+      cards.forEach(c => { c.fx = 0; c.o = 1; });
+    }
+    if (running) {
+      cards.forEach(c => { if (c.item.type === 'video' && c.x < 1.2 * W && c.x + c.w > -.2 * W) setPlay(c, true); });
+    }
   }
 
   /* ---- раскладка ---- */
@@ -1167,7 +1432,7 @@ function createProjects() {
   function entrance() {
     if (entered) return; entered = true;
     if (reduced) { cards.forEach(c => { c.o = 1; c.fx = 0; }); return; }
-    cards.forEach((c, i) => { c.fx = W * .4; c.o = 0; gsap.to(c, { fx: 0, o: 1, duration: 1.1, ease: 'expo.out', delay: .3 + i * .05 }); });
+    cards.forEach((c, i) => { c.fx = W * .4; c.o = 0; gsap.to(c, { fx: 0, o: 1, duration: 1.1, ease: 'expo.out', delay: .3 + Math.min(i, 12) * .05 }); });
   }
 
   return {
@@ -1176,15 +1441,17 @@ function createProjects() {
       if (built) return; built = true;
       buildDom();
       // реальные пропорции берём из постеров (не дольше 3 секунд)
-      cards.forEach(c => { if (c.item.aspect) c.aspect = c.item.aspect; }); // пропорции заданы в WORKS — не ждём загрузки постеров
-      await Promise.race([Promise.all(cards.filter(c => !c.item.aspect).map(async c => { const im = await loadImage(c.item.poster); if (im && im.naturalHeight) c.aspect = im.naturalWidth / im.naturalHeight; })), wait(3)]);
-      layout();
+      allCards.forEach(c => { if (c.item.aspect) c.aspect = c.item.aspect; }); // пропорции заданы в WORKS — не ждём загрузки постеров
+      await Promise.race([Promise.all(allCards.filter(c => !c.item.aspect).map(async c => { const im = await loadImage(c.item.poster); if (im && im.naturalHeight) c.aspect = im.naturalWidth / im.naturalHeight; })), wait(3)]);
+      applyBlock(activeBlock, false);
       // Начинаем загрузку первых видимых роликов до появления ленты.
       cards.forEach(c => { if (c.item.type === 'video' && c.x - offset < 1.2 * W && c.x - offset + c.w > -.2 * W) ensureVideo(c); });
       window.addEventListener('resize', () => { if (built) layout(); });
     },
+    getBlock() { return activeBlock; },
+    setBlock(key, animate = true) { if (built) applyBlock(key, animate); else activeBlock = key; },
     enter() { running = true; lastPlayEval = 0; loop(); entrance(); },
-    leave() { running = false; cancelAnimationFrame(raf); cards.forEach(c => setPlay(c, false)); setHover(null); closeLB(); },
+    leave() { running = false; cancelAnimationFrame(raf); allCards.forEach(c => setPlay(c, false)); setHover(null); closeLB(); },
   };
 }
 
@@ -1712,16 +1979,21 @@ void main(){
   if (isTouch) return;
   const view = document.getElementById('projects');
   const ring = document.createElement('div'); ring.className = 'ring-cursor'; document.body.appendChild(ring);
-  let x = -100, y = -100, tx = -100, ty = -100, down = false, sx = 0, sy = 0, shown = false;
+  let x = -100, y = -100, tx = -100, ty = -100, down = false, sx = 0, sy = 0, shown = false, overUi = false;
   const lbEl = document.getElementById('lb');
-  const active = () => location.hash === '#projects' && getComputedStyle(lbEl).visibility !== 'visible';
+  const active = () => (location.hash === '#projects' || location.hash.startsWith('#projects/')) && getComputedStyle(lbEl).visibility !== 'visible' && !overUi;
   window.addEventListener('pointermove', e => {
     if (e.pointerType !== 'mouse') return;
     tx = e.clientX; ty = e.clientY;
+    overUi = !!(e.target && e.target.closest && e.target.closest('.dock, .order, .menu'));
     if (!shown) { x = tx; y = ty; }
     if (down && Math.hypot(tx - sx, ty - sy) > 4) ring.classList.add('drag');
   });
-  view.addEventListener('pointerdown', e => { if (e.pointerType === 'mouse') { down = true; sx = e.clientX; sy = e.clientY; } });
+  view.addEventListener('pointerdown', e => {
+    if (e.pointerType === 'mouse' && !(e.target && e.target.closest && e.target.closest('button,a'))) {
+      down = true; sx = e.clientX; sy = e.clientY;
+    }
+  });
   window.addEventListener('pointerup', () => { down = false; ring.classList.remove('drag'); });
   document.addEventListener('mouseleave', () => { shown = false; ring.style.opacity = 0; });
   (function tick() {
