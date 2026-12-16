@@ -6,7 +6,9 @@ import * as THREE from 'three';
 // Куда ведёт кнопка «Заказать» и ссылка «Написать» в разделе «Обо мне».
 // Можно заменить на личный Telegram, например 'https://t.me/username'.
 const CONTACT_URL = 'https://t.me/margarita_1003';
+const TG_CHANNEL_URL = 'https://t.me/veralanskaya_ai';
 const INSTAGRAM_URL = 'https://www.instagram.com/vera.lanskaya.ai/';
+const THREADS_URL = 'https://www.threads.com/@vera.lanskaya.ai';
 
 /* =====================================================================
    WORKS — ВСЕ РАБОТЫ САЙТА. Меняйте/добавляйте/удаляйте элементы здесь.
@@ -1701,7 +1703,9 @@ void main(){
     { kind: 'quote', body: '«Персонаж живёт дольше одного ролика.»', by: '— зачем бренду своё ИИ-лицо' },
     { kind: 'links', head: 'Связаться', items: [
       { t: 'Написать в Telegram →', link: { url: CONTACT_URL, blank: true } },
-      { t: 'Написать в Instagram →', link: { url: INSTAGRAM_URL, blank: true } },
+      { t: 'Telegram-канал →', link: { url: TG_CHANNEL_URL, blank: true } },
+      { t: 'Instagram →', link: { url: INSTAGRAM_URL, blank: true } },
+      { t: 'Threads →', link: { url: THREADS_URL, blank: true } },
       { t: 'Смотреть все работы →', link: { url: '#projects', blank: false } },
       { t: 'Напишите: что за бизнес, где будет ролик и к какому сроку' }] },
   ];
@@ -1973,7 +1977,7 @@ void main(){
   window.addEventListener('pointermove', e => {
     if (e.pointerType !== 'mouse') return;
     tx = e.clientX; ty = e.clientY;
-    overUi = !!(e.target && e.target.closest && e.target.closest('.dock, .order, .menu'));
+    overUi = !!(e.target && e.target.closest && e.target.closest('.socials, .dock, .order, .menu'));
     if (!shown) { x = tx; y = ty; }
     if (down && Math.hypot(tx - sx, ty - sy) > 4) ring.classList.add('drag');
   });
