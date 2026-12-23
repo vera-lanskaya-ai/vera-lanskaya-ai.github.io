@@ -172,6 +172,45 @@ const WORKS = [
 
   /* ---- КИНО ---- */
   {
+    "id": 67,
+    "block": "cinema",
+    "aspect": 1.7777777777777777,
+    "type": "video",
+    "file": "works/lishniy-2031.mp4",
+    "poster": "works/lishniy-2031-cover.jpg",
+    "title": "Лишний (2031)",
+    "category": "Короткометражный фильм",
+    "year": 2026,
+    "desc": "Фантастический короткометражный фильм о мире 2031 года: живые эмоции, напряжение и кинематографичный звук.",
+    "controls": true
+  },
+  {
+    "id": 68,
+    "block": "cinema",
+    "aspect": 0.5625,
+    "type": "video",
+    "file": "works/vysokaya-kukhnya.mp4",
+    "poster": "works/vysokaya-kukhnya-table.jpg",
+    "title": "Высокая кухня",
+    "category": "Короткометражный фильм",
+    "year": 2026,
+    "desc": "Ресторанная дуэль шефа Виктора и фуд-блогера Макса. Полный фильм с репликами, музыкой и субтитрами.",
+    "controls": true
+  },
+  {
+    "id": 69,
+    "block": "cinema",
+    "aspect": 0.5625,
+    "type": "video",
+    "file": "works/eto-na-novyy-god-s01.mp4",
+    "poster": "works/svc-cartoon-kids.jpg",
+    "title": "Это на Новый год!",
+    "category": "Кукольный AI-сериал",
+    "year": 2026,
+    "desc": "Кукольный новогодний stop-motion сериал про семейные традиции и «неприкосновенный запас» к празднику.",
+    "controls": true
+  },
+  {
     "id": 56,
     "block": "cinema",
     "aspect": 0.5625,
@@ -480,6 +519,30 @@ const WORKS = [
   },
 
   /* ---- ПЕРСОНАЖИ ---- */
+  {
+    "id": 70,
+    "block": "characters",
+    "aspect": 1.7821782178217822,
+    "type": "image",
+    "file": "works/lishniy-2031-maxim.jpg",
+    "poster": "works/lishniy-2031-maxim.jpg",
+    "title": "Максим. Лишний (2031)",
+    "category": "ИИ-персонаж",
+    "year": 2026,
+    "desc": "Главный герой фантастического короткометражного фильма «Лишний (2031)»."
+  },
+  {
+    "id": 71,
+    "block": "characters",
+    "aspect": 0.565149136577708,
+    "type": "image",
+    "file": "works/svc-cartoon-zefir.jpg",
+    "poster": "works/svc-cartoon-zefir.jpg",
+    "title": "Кот Зефир. Это на Новый год!",
+    "category": "ИИ-персонаж",
+    "year": 2026,
+    "desc": "Кукольный персонаж новогоднего stop-motion сериала «Это на Новый год!»."
+  },
   {
     "id": 57,
     "block": "characters",
@@ -1957,7 +2020,6 @@ void main(){
   await loadFonts();
   views.gallery = createGallery();
   views.projects = createProjects();
-  views.about = createAbout();
   route();
 })();
 
