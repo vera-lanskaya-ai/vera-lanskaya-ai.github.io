@@ -172,6 +172,11 @@
           body: JSON.stringify(payload)
         });
         if (!res.ok) throw new Error('HTTP ' + res.status);
+        if (typeof window.vlGoal === 'function') {
+          window.vlGoal('lead_form_submit', { service: payload.service || 'Общая' });
+        } else if (typeof window.ym === 'function') {
+          window.ym(115183781, 'reachGoal', 'lead_form_submit', { service: payload.service || 'Общая' });
+        }
         form.reset();
         status.className = 'form-status ok';
         status.textContent = 'Заявка отправлена! Ответим в ближайшее время и пришлём расчёт или пробный кадр.';

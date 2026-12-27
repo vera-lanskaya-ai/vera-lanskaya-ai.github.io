@@ -1,0 +1,984 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0a0c">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0a0c'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='18' fill='%23d8b888'%3EV%3C/text%3E%3C/svg%3E">
+  <title>Живые ИИ-фото и свет: как выключить пластик — Гайд студии Vera Lanskaya AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Literata:ital,wght@0,300..500;1,300..500&display=swap">
+  <link rel="stylesheet" href="guide-web-v5.css">
+<link rel="canonical" href="https://vera-lanskaya-ai.ru/guides/04-zhivye-foto-i-svet.html">
+  <!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){
+try{var c=JSON.parse(localStorage.getItem("vl.analytics.choice"));if(c&&c.data===false&&c.time&&c.time+90*86400000>Date.now()){window.__vlOptOut=true;return;}}catch(err){}
+m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();
+for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+if(!window.__vlOptOut){
+ym(115186496, "init", { clickmap:true, trackLinks:true, accurateTrackBounce:true });
+ym(115183781, "init", { clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:false });
+}
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/115186496" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<noscript><div><img src="https://mc.yandex.ru/watch/115183781" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<link rel="stylesheet" href="/assets/choice.css?v=3">
+</head>
+<body>
+
+  <header class="s-head">
+    <div class="s-head-in">
+      <a class="s-logo" href="../gaidy.html">VERA<span>.AI</span></a>
+      <nav class="s-nav" aria-label="Разделы гайда">
+        <a href="../gaidy.html">← Все гайды</a>
+        <a href="#compare">Пластик vs Кино</a>
+        <a href="#spotlight">Схемы света</a>
+        <a href="#lenses">4 объектива</a>
+        <a href="#identity">Одно лицо</a>
+        <a href="#builder">Конструктор промпта</a>
+        <a href="#checklist">Чек-лист</a>
+      </nav>
+      <a class="s-cta-top" href="pdf/04_zhivye_foto_i_svet_lookbook_v5.pdf" target="_blank" rel="noopener">Скачать PDF-лукбук ↓</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <nav class="crumbs" aria-label="Навигация">
+      <a href="../gaidy.html">Библиотека гайдов</a>
+      <span>/</span>
+      <strong>Выпуск 04 · Живые ИИ-фото и свет</strong>
+    </nav>
+
+    <!-- ПЕРВЫЙ ЭКРАН -->
+    <section class="hero">
+      <div class="hero-split">
+        <div>
+          <h1>Живые ИИ-фото и свет: <em>как выключить пластик</em></h1>
+          <p class="lead">По умолчанию нейросеть ставит плоскую вспышку в лоб и стирает поры, превращая лицо в восковую маску. Здесь на реальных кадрах студии показано, как переключить генерацию на физический свет, оптику и живую кожу.</p>
+
+          <div class="utp-row">
+            <span class="utp-pill gold">Разбор на реальных съёмках студии</span>
+            <span class="utp-pill">Готовые фразы с копированием в 1 клик</span>
+            <span class="utp-pill">Подходит для Nano Banana, Midjourney и Flux</span>
+          </div>
+
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#builder">Собрать свой промпт ↓</a>
+            <a class="btn btn-wine" href="#compare">Смотреть разбор кадров</a>
+            <a class="btn btn-ghost" href="pdf/04_zhivye_foto_i_svet_lookbook_v5.pdf" target="_blank" rel="noopener">PDF-версия (12 стр.)</a>
+          </div>
+        </div>
+
+        <div class="hero-pair">
+          <figure class="hero-frame is-plastic">
+            <span class="frame-tag bad">✗ До · Пластик</span>
+            <img src="assets/01_plan1_plastik.jpg" alt="Типичный пластиковый ИИ-портрет со светом в лоб">
+            <figcaption class="frame-foot">Свет в лоб и слова «8k, perfect skin» стирают объём и поры.</figcaption>
+          </figure>
+          <figure class="hero-frame is-cinema">
+            <span class="frame-tag good">✓ После · Живое кино</span>
+            <img src="assets/05_plan5_krupnyi_emociya.jpg" alt="Тот же герой в боковом закатном свете с живой кожей">
+            <figcaption class="frame-foot">Тот же герой: низкое солнце сбоку-сзади, мягкая тень и фактура кожи.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- РАЗДЕЛ 1: ПЛАСТИК VS КИНО (ПЕРЕКЛЮЧАТЕЛЬ БЕЗ РАЗРЕЗАННЫХ ЛИЦ) -->
+    <section class="sec" id="compare">
+      <div class="sec-head">
+        <h2 class="sec-h">Две главные ошибки, <em>выдающие дешёвую генерацию</em></h2>
+        <p class="sec-sub">Выберите сцену ниже: можно смотреть оба кадра рядом или открыть каждый крупно, а справа сразу скопировать рабочий запрос.</p>
+      </div>
+
+      <div class="tap-bar">
+        <div class="seg-tabs" role="tablist" aria-label="Выбор примера сравнения">
+          <button class="seg-tab is-active" type="button" data-scene="skin">1. Свет и фактура кожи</button>
+          <button class="seg-tab" type="button" data-scene="depth">2. Плоская стена vs 3 плана глубины</button>
+        </div>
+
+        <div class="view-pills" aria-label="Режим просмотра кадров">
+          <button class="view-pill is-active" type="button" data-view="both">Оба кадра рядом</button>
+          <button class="view-pill" type="button" data-view="before">Крупно: «До»</button>
+          <button class="view-pill" type="button" data-view="after">Крупно: «После»</button>
+        </div>
+      </div>
+
+      <div class="compare-workbench">
+        <div class="compare-stage" id="cmpStage" data-mode="both">
+          <figure class="cmp-card is-before">
+            <span class="frame-tag bad" id="cmpBeforeBadge">✗ До · Вспышка в лоб</span>
+            <img id="cmpBeforeImg" src="assets/01_plan1_plastik.jpg" alt="Кадр до исправления света">
+            <figcaption class="frame-foot" id="cmpBeforeCap">Одинаковая яркость на обеих щеках делает лицо плоским и резиновым.</figcaption>
+          </figure>
+          <figure class="cmp-card is-after">
+            <span class="frame-tag good" id="cmpAfterBadge">✓ После · Контровой закат 85mm</span>
+            <img id="cmpAfterImg" src="assets/05_plan5_krupnyi_emociya.jpg" alt="Кадр после постановки света">
+            <figcaption class="frame-foot" id="cmpAfterCap">Свет рисует контур волос и оставляет живую тень на дальней стороне лица.</figcaption>
+          </figure>
+        </div>
+
+        <div class="cmp-details">
+          <div class="diff-box bad">
+            <div class="diff-title">✗ Убираем слова-пустышки</div>
+            <p class="diff-text" id="cmpBadText">Вычёркиваем <span class="strike-code">8k</span> <span class="strike-code">ultra realistic</span> <span class="strike-code">cinematic lighting</span> <span class="strike-code">perfect skin</span> — для нейросети это команда включить пластиковый 3D-глянец.</p>
+          </div>
+
+          <div class="diff-box good">
+            <div class="diff-title">✓ Задаём физику как оператору</div>
+            <p class="diff-text" id="cmpGoodText">Называем <strong>откуда светит прибор</strong> (низкое солнце слева-сзади), <strong>где лежит тень</strong> (на правой щеке), <strong>объектив</strong> (<code>85mm f/2.0</code>) и прямую команду не ретушировать поры.</p>
+          </div>
+
+          <div class="prompt-card">
+            <div class="prompt-top">
+              <span class="prompt-title" id="cmpPromptLabel">Рабочий промпт кадра «После»</span>
+              <button class="copy-btn" type="button" id="cmpCopyBtn" data-copy="candid close-up portrait of a 28yo man with tousled dark hair, warm late-afternoon rim sunlight from back-left, soft shadow across right cheek, unretouched skin with visible pores, shot on 85mm f/2.0, subtle film grain --ar 9:16 --raw">
+                <span>Скопировать промпт</span>
+              </button>
+            </div>
+            <div class="prompt-body" id="cmpPromptBody">candid close-up portrait of a 28yo man with tousled dark hair, <span class="tok-hi">warm late-afternoon rim sunlight from back-left</span>, <span class="tok-hi">soft shadow across right cheek</span>, <span class="tok-hi">unretouched skin with visible pores</span>, shot on <span class="tok-hi">85mm f/2.0</span>, subtle film grain --ar 9:16 --raw</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- РАЗДЕЛ 2: СВЕТОВОЙ СТЕНД С НАГЛЯДНОЙ ПОДСВЕТКОЙ ЗОН НА ФОТО -->
+    <section class="sec" id="spotlight">
+      <div class="sec-head">
+        <h2 class="sec-h">Интерактивный разбор: <em>нажимайте на зоны ① ② ③</em></h2>
+        <p class="sec-sub">Кликните по кружку на самом кадре или по карточке справа — подсветится нужная область съёмки и появится точная английская фраза для вашего запроса.</p>
+      </div>
+
+      <div class="tap-bar">
+        <div class="seg-tabs" role="tablist" aria-label="Выбор кадра для разбора по точкам">
+          <button class="seg-tab is-active" type="button" data-spot-case="warmcool">Схема «Тёплая лампа + холодное окно»</button>
+          <button class="seg-tab" type="button" data-spot-case="texture">Возраст и фактура без «бьюти-фильтра»</button>
+        </div>
+      </div>
+
+      <div class="spot-grid">
+        <div class="spot-photo-wrap" id="spotPhotoWrap">
+          <img id="spotImg" src="assets/kogo-zhdut-doma-cover.jpg" alt="Разбор схемы света по точкам" style="object-position: center 18%;">
+          <div class="spot-ring" id="spotRing" style="top: 48%; left: 84%;"></div>
+          <button class="spot-pin is-active" type="button" data-spot-pin="0" style="top: 48%; left: 84%;" aria-label="Точка 1">1</button>
+          <button class="spot-pin" type="button" data-spot-pin="1" style="top: 17%; left: 82%;" aria-label="Точка 2">2</button>
+          <button class="spot-pin" type="button" data-spot-pin="2" style="top: 41%; left: 46%;" aria-label="Точка 3">3</button>
+        </div>
+
+        <div class="spot-panel">
+          <div class="spot-selector-list" id="spotButtons">
+            <!-- Заполняется и переключается мгновенно -->
+          </div>
+
+          <div class="spot-active-card">
+            <h3 id="spotDetailTitle">1. Тёплый рисующий свет справа</h3>
+            <p id="spotDetailDesc">Настольная лампа с тёплым абажуром даёт мягкий золотистый блик на скуле, прядях и ворсе шубы. Вместо абстрактного «красивого света» мы называем реальный бытовой источник прямо в кадре.</p>
+
+            <div class="prompt-card">
+              <div class="prompt-top">
+                <span class="prompt-title">Готовая фраза этого приёма</span>
+                <button class="copy-btn" type="button" id="spotCopyBtn" data-copy="warm tungsten bedside lamp glowing on the right, soft golden key light catching cheekbone and fur texture">
+                  <span>Скопировать фразу</span>
+                </button>
+              </div>
+              <div class="prompt-body" id="spotPromptText">warm tungsten bedside lamp glowing on the right, soft golden key light catching cheekbone and fur texture</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- РАЗДЕЛ 3: 4 ОБЪЕКТИВА ГЛАЗАМИ -->
+    <section class="sec" id="lenses">
+      <div class="sec-head">
+        <h2 class="sec-h">Оптика глазами: <em>какой объектив ставить в запрос</em></h2>
+        <p class="sec-sub">Фокусное расстояние меняет пропорции лица и глубину фона сильнее любых прилагательных. Нажмите на нужную карточку — готовая строка оптики подставится вниз.</p>
+      </div>
+
+      <div class="lens-grid" id="lensGrid">
+        <button class="lens-card" type="button" data-lens-title="35mm · f/2.8 — Герой внутри среды" data-lens-code="shot on 35mm lens at f/2.8, candid street reportage framing, natural environmental context and depth">
+          <div class="lens-photo">
+            <img src="assets/kogo-zhdut-doma-brunette.jpg" alt="Пример 35mm на улице" style="object-position: center 14%;">
+            <span class="lens-focal">35mm · f/2.8</span>
+            <span class="lens-state">Выбрать</span>
+          </div>
+          <div class="lens-info">
+            <strong>Герой + улица</strong>
+            <span>Живой репортаж в движении, в кадре читается город и воздух вокруг.</span>
+          </div>
+        </button>
+
+        <button class="lens-card" type="button" data-lens-title="50mm · f/4 — Честный фэшн и фактура одежды" data-lens-code="shot on 50mm lens at f/4, true-to-eye editorial fashion framing, crisp garment tailoring and leather grain">
+          <div class="lens-photo">
+            <img src="assets/fashion-look6-detail.jpg" alt="Пример 50mm фэшн-лукбук" style="object-position: center 20%;">
+            <span class="lens-focal">50mm · f/4</span>
+            <span class="lens-state">Выбрать</span>
+          </div>
+          <div class="lens-info">
+            <strong>Фэшн и каталог</strong>
+            <span>Пропорции как видит глаз: крой, кожа, мех и сумка остаются в резкости.</span>
+          </div>
+        </button>
+
+        <button class="lens-card is-active" type="button" data-lens-title="85mm · f/2.0 — Киношный крупный портрет" data-lens-code="shot on 85mm lens at f/2.0, intimate cinema portrait compression, creamy warm bokeh background">
+          <div class="lens-photo">
+            <img src="assets/vysokaya-kukhnya-max.jpg" alt="Пример 85mm крупный портрет" style="object-position: center 15%;">
+            <span class="lens-focal">85mm · f/2.0</span>
+            <span class="lens-state">Выбрано ✓</span>
+          </div>
+          <div class="lens-info">
+            <strong>Крупный портрет</strong>
+            <span>Идеальные пропорции лица без искажений носа и мягкое размытие фона.</span>
+          </div>
+        </button>
+
+        <button class="lens-card" type="button" data-lens-title="100mm macro — Тактильная деталь крупно" data-lens-code="shot on 100mm macro lens at f/2.8, extreme tactile micro-texture, fine surface relief and natural dust particles">
+          <div class="lens-photo">
+            <img src="assets/makro-obektiv.jpg" alt="Пример 100mm макро-объектив" style="object-position: center 45%;">
+            <span class="lens-focal">100mm macro</span>
+            <span class="lens-state">Выбрать</span>
+          </div>
+          <div class="lens-info">
+            <strong>Макро-деталь</strong>
+            <span>Ювелирка, металл, капли, флаконы и кожа с живыми микропылинками.</span>
+          </div>
+        </button>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-top">
+          <span class="prompt-title" id="lensActiveLabel">Выбрано: 85mm · f/2.0 — Киношный крупный портрет</span>
+          <button class="copy-btn" type="button" id="lensCopyBtn" data-copy="shot on 85mm lens at f/2.0, intimate cinema portrait compression, creamy warm bokeh background">
+            <span>Скопировать строку оптики</span>
+          </button>
+        </div>
+        <div class="prompt-body" id="lensActiveCode">shot on 85mm lens at f/2.0, intimate cinema portrait compression, creamy warm bokeh background</div>
+      </div>
+    </section>
+
+    <!-- РАЗДЕЛ 4: ОДНО ЛИЦО В 10 СЦЕНАХ + КЛЮЧИ MIDJOURNEY -->
+    <section class="sec" id="identity">
+      <div class="sec-head">
+        <h2 class="sec-h">«Лицо одно — сцен десять» <em>и чистые ключи генерации</em></h2>
+        <p class="sec-sub">Как свести двух постоянных героев в общую сцену без потери сходства и какие 4 параметра выключают искусственный глянец.</p>
+      </div>
+
+      <div class="triptych-layout">
+        <div class="triptych-visuals">
+          <figure class="trip-card">
+            <span class="frame-tag good">Эталон №1 · Героиня</span>
+            <img src="assets/semeynye-tsennosti-adelaida.jpg" alt="Исходный эталон героини" style="object-position: center 22%;">
+          </figure>
+          <figure class="trip-card">
+            <span class="frame-tag good">Эталон №2 · Герой</span>
+            <img src="assets/semeynye-tsennosti-eduard.jpg" alt="Исходный эталон героя" style="object-position: center 18%;">
+          </figure>
+          <figure class="trip-card is-wide">
+            <span class="frame-tag good">Общая сцена · оба лица, свет свечей и фактура удержаны 1-в-1</span>
+            <img src="assets/semeynye-tsennosti-toast.jpg" alt="Два героя вместе в одной сцене при свечах" style="object-position: center 48%;">
+          </figure>
+        </div>
+
+        <div class="rules-stack">
+          <div class="rule-item">
+            <strong>1. Всегда подавайте первичный оригинал из кастинга</strong>
+            <p>Не берите стоп-кадры из прошлых дублей: на третьей перерисовке черты лица и тон кожи начинают необратимо «плыть».</p>
+          </div>
+          <div class="rule-item">
+            <strong>2. Описывайте характерные приметы вместо «same face»</strong>
+            <p>Коротко назовите форму скул, посадку глаз, седину или асимметрию улыбки и согласуйте температуру света сцены с эталоном.</p>
+          </div>
+
+          <div class="mj-keys-grid">
+            <div class="mj-key">
+              <code>--raw</code>
+              <span>Выключает встроенный «украшатель» Midjourney.</span>
+            </div>
+            <div class="mj-key">
+              <code>--s 50..120</code>
+              <span>Удерживает документальную честность кадра.</span>
+            </div>
+            <div class="mj-key">
+              <code>--sref URL</code>
+              <span>Переносит цветовую температуру с кадра-эталона.</span>
+            </div>
+            <div class="mj-key">
+              <code>--no studio glow</code>
+              <span>Убирает студийный лоск (вместо слова <em>without</em>).</span>
+            </div>
+          </div>
+
+          <div class="prompt-card">
+            <div class="prompt-top">
+              <span class="prompt-title">Достроить кадр до 9:16 под Reels без сдвига лица</span>
+              <button class="copy-btn" type="button" data-copy="change aspect ratio to 9:16 by extending the environment above and below; keep all existing pixels, facial features, lighting, and subject position strictly locked">
+                <span>Скопировать команду</span>
+              </button>
+            </div>
+            <div class="prompt-body">change aspect ratio to 9:16 by extending the environment above and below; keep all existing pixels, facial features, lighting, and subject position strictly locked</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- РАЗДЕЛ 5: ЖИВОЙ КОНСТРУКТОР ПРОМПТА (В СТИЛЕ КАЛЬКУЛЯТОРА САЙТА) -->
+    <section class="sec" id="builder">
+      <div class="sec-head">
+        <h2 class="sec-h">Живой конструктор <em>фото-промпта без пластика</em></h2>
+        <p class="sec-sub">Переключайте свет, оптику и режим фактуры (а при желании впишите героя и локацию на английском или оставьте подсказки) — готовый запрос обновится мгновенно.</p>
+      </div>
+
+      <div class="builder-wrap">
+        <div class="builder-grid">
+          <div>
+            <div class="b-step">
+              <span class="b-label">1. Схема света</span>
+              <div class="chip-group" data-b-group="light">
+                <button class="chip is-active" type="button"
+                  data-img="assets/bag-backstage.jpg"
+                  data-pos="center 30%"
+                  data-title="Мягкое окно сбоку"
+                  data-desc="Рассеянный дневной свет рисует спокойный объём для фэшн-съёмок и портретов."
+                  data-val="soft overcast window daylight from the left, gentle natural shadow falloff on the far cheek">Мягкое окно сбоку</button>
+
+                <button class="chip" type="button"
+                  data-img="assets/kogo-zhdut-doma-cover.jpg"
+                  data-pos="center 20%"
+                  data-title="Тёплая лампа + холодные сумерки"
+                  data-desc="Контраст температур сразу создаёт киношную глубину без фотошопа."
+                  data-val="warm tungsten tabletop lamp on the right contrasting with cool dusk blue window light behind">Тёплая лампа + сумерки</button>
+
+                <button class="chip" type="button"
+                  data-img="assets/05_plan5_krupnyi_emociya.jpg"
+                  data-pos="center 20%"
+                  data-title="Низкий контровой закат"
+                  data-desc="Солнце сбоку-сзади подсвечивает пряди волос и сохраняет живую тень на лице."
+                  data-val="low golden-hour rim sunlight from back-left catching hair strands, warm natural skin highlights and soft cheek shadow">Контровой закат</button>
+              </div>
+            </div>
+
+            <div class="b-step">
+              <span class="b-label">2. Объектив</span>
+              <div class="chip-group" data-b-group="optic">
+                <button class="chip" type="button" data-val="35mm lens at f/2.8, candid environmental depth">35mm · среда и улица</button>
+                <button class="chip" type="button" data-val="50mm lens at f/4, crisp editorial fashion framing">50mm · фэшн и одежда</button>
+                <button class="chip is-active" type="button" data-val="85mm lens at f/2.0, intimate portrait compression, creamy bokeh">85mm · крупный портрет</button>
+              </div>
+            </div>
+
+            <div class="b-step">
+              <span class="b-label">3. Защита кожи и фактуры</span>
+              <div class="chip-group" data-b-group="skin">
+                <button class="chip is-active" type="button" data-val="unretouched natural skin with visible pores and subtle asymmetry, no beauty filter">Живой портрет (поры без ретуши)</button>
+                <button class="chip" type="button" data-val="authentic age lines, natural skin micro-relief, tactile fabric weave, zero skin smoothing">Благородный возраст без омоложения</button>
+                <button class="chip" type="button" data-val="tactile wool, leather grain and fabric stitching in crisp focus, natural matte skin">Фэшн-ткани, кожа и аксессуары</button>
+              </div>
+            </div>
+
+            <div class="b-inputs">
+              <div class="b-field">
+                <label for="inSubject">Кто в кадре (необязательно)</label>
+                <input id="inSubject" type="text" placeholder="30yo woman in burgundy wool coat">
+              </div>
+              <div class="b-field">
+                <label for="inSetting">Локация и передний план (необязательно)</label>
+                <input id="inSetting" type="text" placeholder="quiet evening cafe, blurred glass in foreground">
+              </div>
+            </div>
+          </div>
+
+          <div class="builder-preview-box">
+            <div class="builder-mini-stage">
+              <div class="builder-thumb">
+                <img id="bPreviewImg" src="assets/bag-backstage.jpg" alt="Пример выбранной схемы света" style="object-position: center 30%;">
+              </div>
+              <div class="builder-stage-meta">
+                <strong id="bPreviewTitle">Мягкое окно сбоку</strong>
+                <p id="bPreviewDesc">Рассеянный дневной свет рисует спокойный объём для фэшн-съёмок и портретов.</p>
+              </div>
+            </div>
+
+            <div class="prompt-card">
+              <div class="prompt-top">
+                <span class="prompt-title">Ваш собранный промпт</span>
+                <button class="copy-btn" type="button" id="bCopyBtn" data-copy="">
+                  <span>Скопировать готовый промпт</span>
+                </button>
+              </div>
+              <div class="prompt-body" id="bOutput"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- РАЗДЕЛ 6: ИНТЕРАКТИВНЫЙ ЧЕК-ЛИСТ ПЕРЕД ЗАПУСКОМ -->
+    <section class="sec" id="checklist">
+      <div class="sec-head">
+        <h2 class="sec-h">Финальная проверка <em>за 15 секунд до генерации</em></h2>
+        <p class="sec-sub">Отметьте готовые пункты кликом — индикатор справа покажет, защищён ли кадр от ИИ-пластика.</p>
+      </div>
+
+      <div class="checklist-grid">
+        <div class="check-list" id="checkList">
+          <button class="check-row" type="button" data-check-item>
+            <span class="check-box">✓</span>
+            <span class="check-text">
+              <strong>Удалены слова-пустышки</strong>
+              <span>В запросе нет <code>8k, photorealistic, HDR, hyperdetailed, perfect skin</code>.</span>
+            </span>
+          </button>
+          <button class="check-row" type="button" data-check-item>
+            <span class="check-box">✓</span>
+            <span class="check-text">
+              <strong>Назван реальный источник и направление света</strong>
+              <span>Окно слева, настольная лампа справа, низкое солнце сбоку-сзади — а не вспышка в лоб.</span>
+            </span>
+          </button>
+          <button class="check-row" type="button" data-check-item>
+            <span class="check-box">✓</span>
+            <span class="check-text">
+              <strong>Герой оторван от стены на 3 плана</strong>
+              <span>Размытая деталь у края кадра → герой со смещением → воздух и глубина позади.</span>
+            </span>
+          </button>
+          <button class="check-row" type="button" data-check-item>
+            <span class="check-box">✓</span>
+            <span class="check-text">
+              <strong>Указан конкретный объектив под план</strong>
+              <span><code>35mm</code> для среды, <code>50mm</code> для одежды, <code>85mm</code> для портрета, <code>100mm macro</code> для деталей.</span>
+            </span>
+          </button>
+          <button class="check-row" type="button" data-check-item>
+            <span class="check-box">✓</span>
+            <span class="check-text">
+              <strong>Вшита защита живой кожи и фактуры</strong>
+              <span>Добавлена строка <code>unretouched skin, visible pores, no beauty filter</code>.</span>
+            </span>
+          </button>
+          <button class="check-row" type="button" data-check-item>
+            <span class="check-box">✓</span>
+            <span class="check-text">
+              <strong>Прикреплён первичный чистый эталон лица</strong>
+              <span>Оригинал из кастинга №1, а не перерисованный стоп-кадр из третьего дубля.</span>
+            </span>
+          </button>
+        </div>
+
+        <div class="check-score-card">
+          <div class="prompt-title">Готовность вашего кадра</div>
+          <div class="score-num" id="scoreNum">0 из 6</div>
+          <div class="progress-track"><div class="progress-bar" id="scoreBar"></div></div>
+          <p class="sec-sub" id="scoreText" style="font-size: 15px;">Отмечайте пункты слева перед отправкой промпта в генерацию.</p>
+          <div class="btn-row" style="margin-top: 6px;">
+            <button class="btn btn-ghost" type="button" id="resetCheckBtn">Сбросить отметки</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- РАЗДЕЛ 7: ПОЛКА СЕРИИ «МАСТЕРСКАЯ» И КОНТАКТЫ -->
+    <section class="sec">
+      <div class="sec-head">
+        <h2 class="sec-h">Библиотека гайдов <em>«Мастерская» Vera Lanskaya AI</em></h2>
+        <p class="sec-sub">Серия практических руководств на базе реальных коммерческих проектов и короткометражных ИИ-фильмов студии.</p>
+      </div>
+
+      <div class="shelf-grid">
+        <a class="shelf-card is-link is-free" href="01-zhivoy-tekst.html">
+          <div class="shelf-cover">
+            <span class="shelf-badge is-free">01 · 0 ₽</span>
+            <img src="assets/covers/cover-01-zhivoy-tekst.jpg" alt="Выпуск 01 — Живой текст без ИИ-штампов" style="object-position: center 22%;" loading="lazy">
+          </div>
+          <div class="shelf-body">
+            <strong>Живой текст без ИИ-штампов</strong>
+            <span>10 примет, словарь и правка</span>
+          </div>
+        </a>
+        <a class="shelf-card is-link" href="../gaidy.html#paid">
+          <div class="shelf-cover">
+            <span class="shelf-badge">02 · 490 ₽</span>
+            <img src="assets/covers/cover-02-ii-video.jpg" alt="Выпуск 02 — ИИ-видео и движение камеры" style="object-position: center 15%;" loading="lazy">
+          </div>
+          <div class="shelf-body">
+            <strong>ИИ-видео и движение камеры</strong>
+            <span>Движение без морфинга</span>
+          </div>
+        </a>
+        <a class="shelf-card is-link" href="../gaidy.html#paid">
+          <div class="shelf-cover">
+            <span class="shelf-badge">03 · 490 ₽</span>
+            <img src="assets/covers/cover-03-ii-agent.jpg" alt="Выпуск 03 — Свой ИИ-агент под проект" style="object-position: center 15%;" loading="lazy">
+          </div>
+          <div class="shelf-body">
+            <strong>Свой ИИ-агент под проект</strong>
+            <span>Память, правила и навыки</span>
+          </div>
+        </a>
+        <div class="shelf-card is-current">
+          <div class="shelf-cover">
+            <span class="shelf-badge">Вы читаете · 04</span>
+            <img src="assets/covers/cover-04-zhivye-foto.jpg" alt="Выпуск 04 — Живые ИИ-фото и свет" style="object-position: center 8%;" loading="lazy">
+          </div>
+          <div class="shelf-body">
+            <strong>Живые ИИ-фото и свет</strong>
+            <span>Оптика, схемы и кожа</span>
+          </div>
+        </div>
+        <a class="shelf-card is-link" href="../gaidy.html#paid">
+          <div class="shelf-cover">
+            <span class="shelf-badge">05 · 490 ₽</span>
+            <img src="assets/covers/cover-05-ii-film.jpg" alt="Выпуск 05 — Короткий ИИ-фильм от идеи до монтажа" style="object-position: center 22%;" loading="lazy">
+          </div>
+          <div class="shelf-body">
+            <strong>Короткий ИИ-фильм от идеи до монтажа</strong>
+            <span>Кастинг, сцены и звук</span>
+          </div>
+        </a>
+        <a class="shelf-card is-link" href="../gaidy.html#paid">
+          <div class="shelf-cover">
+            <span class="shelf-badge">06 · 690 ₽</span>
+            <img src="assets/covers/cover-06-kamera-kompoziciya.jpg" alt="Выпуск 06 — Камера и киношная композиция в ИИ-видео" style="object-position: center 15%;" loading="lazy">
+          </div>
+          <div class="shelf-body">
+            <strong>Камера и киношная композиция в ИИ-видео</strong>
+            <span>3 плана глубины и движение</span>
+          </div>
+        </a>
+        <a class="shelf-card is-link" href="../gaidy.html#paid">
+          <div class="shelf-cover">
+            <span class="shelf-badge">07 · 690 ₽</span>
+            <img src="assets/covers/cover-07-mimika-facs.jpg" alt="Выпуск 07 — Живая мимика и эмоции по FACS" style="object-position: center 15%;" loading="lazy">
+          </div>
+          <div class="shelf-body">
+            <strong>Живая мимика и эмоции по FACS</strong>
+            <span>Мышцы лица вместо ярлыков</span>
+          </div>
+        </a>
+        <a class="shelf-card is-link" href="../gaidy.html#paid">
+          <div class="shelf-cover">
+            <span class="shelf-badge">08 · 990 ₽</span>
+            <img src="assets/covers/cover-08-stabilnyi-personazh.jpg" alt="Выпуск 08 — Стабильный ИИ-персонаж от кастинга до серии сцен" style="object-position: center 15%;" loading="lazy">
+          </div>
+          <div class="shelf-body">
+            <strong>Стабильный ИИ-персонаж от кастинга до серии сцен</strong>
+            <span>Флагман · серия сцен 1-в-1</span>
+          </div>
+        </a>
+      </div>
+
+      <div class="final-cta">
+        <div class="final-cta-copy">
+          <h3>Нужна вся библиотека гайдов или съёмка проекта под ключ?</h3>
+          <p>Скачайте журнальную PDF-версию этого выпуска для телефона или напишите в Telegram — помогу подобрать остальные гайды серии либо рассчитаем задачу для вашего бренда.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://t.me/margarita_1003" target="_blank" rel="noopener">Написать в Telegram →</a>
+          <a class="btn btn-wine" href="pdf/04_zhivye_foto_i_svet_lookbook_v5.pdf" target="_blank" rel="noopener">Скачать PDF-лукбук</a>
+          <a class="btn btn-ghost" href="../gaidy.html">Все 8 гайдов</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+<footer class="s-foot">
+  <div class="s-foot-in">
+    <div>
+      <div>Vera Lanskaya AI · Все люди и сцены на сайте созданы нейросетью.</div>
+      <div class="s-foot-legal">ИП Малышев Евгений Сергеевич · ИНН 370104712809 · ОГРНИП 326508100679639 · E-mail: <a href="mailto:vera.lanskaya.studio@gmail.com">vera.lanskaya.studio@gmail.com</a> · Telegram: <a href="https://t.me/margarita_1003" target="_blank" rel="noopener">@margarita_1003</a> · Договор, безналичный расчёт, ЭДО.</div>
+      <div class="s-foot-legal">Информация на сайте носит справочный характер и не является публичной офертой (ст. 437 ГК РФ). <a href="../privacy.html" style="text-decoration:underline">Политика обработки персональных данных</a></div>
+    </div>
+    <div class="s-foot-links">
+      <a href="../index.html">Главная</a>
+      <a href="../uslugi.html">Все услуги</a>
+      <a href="../gaidy.html">Гайды</a>
+      <a href="../privacy.html">Конфиденциальность</a>
+      <a href="../pricing.md">Прайс (MD)</a>
+      <a href="https://t.me/veralanskaya_ai" target="_blank" rel="noopener">Telegram</a>
+      <a href="https://www.instagram.com/vera.lanskaya.ai/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.threads.com/@vera.lanskaya.ai" target="_blank" rel="noopener">Threads</a>
+    </div>
+  </div>
+</footer>
+  <script defer src="/assets/choice.js?v=4"></script>
+<script defer src="/assets/privacy-choice.js?v=4"></script>
+<script defer src="/assets/vl-goals-115183781.js?v=2"></script>
+  <script>
+    (function () {
+      // Утилита копирования в буфер обмена с чётким визуальным откликом
+      function copyText(text, btn) {
+        var span = btn.querySelector('span') || btn;
+        var prev = btn.getAttribute('data-orig-label') || span.textContent;
+        btn.setAttribute('data-orig-label', prev);
+
+        function done() {
+          btn.classList.add('is-copied');
+          span.textContent = 'Скопировано ✓';
+          setTimeout(function () {
+            btn.classList.remove('is-copied');
+            span.textContent = prev;
+          }, 1900);
+        }
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done).catch(function () {
+            fallback(text);
+            done();
+          });
+        } else {
+          fallback(text);
+          done();
+        }
+      }
+
+      function fallback(text) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+      }
+
+      document.addEventListener('click', function (e) {
+        var btn = e.target.closest('.copy-btn');
+        if (!btn) return;
+        var text = btn.getAttribute('data-copy') || '';
+        if (text) copyText(text, btn);
+      });
+
+      // 1. Раздел сравнения: 2 сцены + 3 режима просмотра (без разрезанных лиц!)
+      var scenes = {
+        skin: {
+          beforeBadge: '✗ До · Вспышка в лоб',
+          beforeImg: 'assets/01_plan1_plastik.jpg',
+          beforeCap: 'Одинаковая яркость на обеих щеках делает лицо плоским и резиновым.',
+          afterBadge: '✓ После · Контровой закат 85mm',
+          afterImg: 'assets/05_plan5_krupnyi_emociya.jpg',
+          afterCap: 'Свет рисует контур волос и оставляет живую тень на дальней стороне лица.',
+          badHtml: 'Вычёркиваем <span class="strike-code">8k</span> <span class="strike-code">ultra realistic</span> <span class="strike-code">cinematic lighting</span> <span class="strike-code">perfect skin</span> — для нейросети это команда включить пластиковый 3D-глянец.',
+          goodHtml: 'Называем <strong>откуда светит прибор</strong> (низкое солнце слева-сзади), <strong>где лежит тень</strong> (на правой щеке), <strong>объектив</strong> (<code>85mm f/2.0</code>) и прямую команду не ретушировать поры.',
+          promptRaw: 'candid close-up portrait of a 28yo man with tousled dark hair, warm late-afternoon rim sunlight from back-left, soft shadow across right cheek, unretouched skin with visible pores, shot on 85mm f/2.0, subtle film grain --ar 9:16 --raw',
+          promptHtml: 'candid close-up portrait of a 28yo man with tousled dark hair, <span class="tok-hi">warm late-afternoon rim sunlight from back-left</span>, <span class="tok-hi">soft shadow across right cheek</span>, <span class="tok-hi">unretouched skin with visible pores</span>, shot on <span class="tok-hi">85mm f/2.0</span>, subtle film grain --ar 9:16 --raw'
+        },
+        depth: {
+          beforeBadge: '✗ До · Плоско вплотную к стене',
+          beforeImg: 'assets/03_plan3_ploskiy_antiprimer.jpg',
+          beforeCap: 'Стена прилипла к спине героя, нет ни переднего плана, ни воздуха позади.',
+          afterBadge: '✓ После · 3 слоя глубины',
+          afterImg: 'assets/04_plan4_tri_sloya.jpg',
+          afterCap: 'Плечо и фонарь на переднем плане → герой в боковом свете → уходящая даль.',
+          badHtml: 'Запрос <span class="strike-code">man standing near stone wall, front view</span> всегда ставит героя «как на паспорт» вплотную к плоскому заднику.',
+          goodHtml: 'Строим кадр <strong>в три эшелона</strong>: размытый предмет близко к объективу (<code>blurred foreground shoulder &amp; lantern</code>), герой со смещением и далёкий горизонт в мягком боке.',
+          promptRaw: 'medium three-quarter shot of a 28yo man in dark cotton tee leaning on weathered wooden crate with warm oil lantern, soft out-of-focus foreground shoulder on left frame edge, vast desert dusk stretching into creamy bokeh behind, low golden rim light, shot on 50mm f/2.2 --ar 9:16 --raw',
+          promptHtml: 'medium three-quarter shot of a 28yo man in dark cotton tee leaning on weathered wooden crate with warm oil lantern, <span class="tok-hi">soft out-of-focus foreground shoulder on left frame edge</span>, <span class="tok-hi">vast desert dusk stretching into creamy bokeh behind</span>, low golden rim light, shot on <span class="tok-hi">50mm f/2.2</span> --ar 9:16 --raw'
+        }
+      };
+
+      var cmpStage = document.getElementById('cmpStage');
+      document.querySelectorAll('[data-scene]').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          document.querySelectorAll('[data-scene]').forEach(function (t) { t.classList.remove('is-active'); });
+          tab.classList.add('is-active');
+          var s = scenes[tab.getAttribute('data-scene')];
+          if (!s) return;
+          document.getElementById('cmpBeforeBadge').textContent = s.beforeBadge;
+          document.getElementById('cmpBeforeImg').src = s.beforeImg;
+          document.getElementById('cmpBeforeCap').textContent = s.beforeCap;
+          document.getElementById('cmpAfterBadge').textContent = s.afterBadge;
+          document.getElementById('cmpAfterImg').src = s.afterImg;
+          document.getElementById('cmpAfterCap').textContent = s.afterCap;
+          document.getElementById('cmpBadText').innerHTML = s.badHtml;
+          document.getElementById('cmpGoodText').innerHTML = s.goodHtml;
+          document.getElementById('cmpPromptBody').innerHTML = s.promptHtml;
+          document.getElementById('cmpCopyBtn').setAttribute('data-copy', s.promptRaw);
+        });
+      });
+
+      document.querySelectorAll('[data-view]').forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          document.querySelectorAll('[data-view]').forEach(function (p) { p.classList.remove('is-active'); });
+          pill.classList.add('is-active');
+          if (cmpStage) cmpStage.setAttribute('data-mode', pill.getAttribute('data-view'));
+        });
+      });
+
+      // 2. Световой стенд с прицелом-подсветкой на фото
+      var spotCases = {
+        warmcool: {
+          img: 'assets/kogo-zhdut-doma-cover.jpg',
+          pos: 'center 18%',
+          points: [
+            {
+              top: '48%', left: '84%',
+              short: 'Тёплая лампа справа (рисующий свет)',
+              sub: 'Мягкое золото на скуле и ворсе меха',
+              title: '1. Тёплый рисующий свет справа',
+              desc: 'Настольная лампа с тёплым абажуром даёт мягкий золотистый блик на скуле, прядях и ворсе шубы. Вместо абстрактного «красивого света» называем реальный бытовой прибор в кадре.',
+              prompt: 'warm tungsten bedside lamp glowing on the right, soft golden key light catching cheekbone and fur texture'
+            },
+            {
+              top: '17%', left: '82%',
+              short: 'Холодные сумерки в окне позади',
+              sub: 'Синий фон сам отделяет силуэт без вырезания',
+              title: '2. Холодный контровой фон окна',
+              desc: 'Синий сумеречный свет из окна создаёт температурный контраст с тёплой лампой. За счёт разницы тепло/холод фигура сама отрывается от фона и кадр выглядит как стоп-кадр кино.',
+              prompt: 'cool twilight blue daylight through blurred window panes behind, natural warm-against-cool color contrast'
+            },
+            {
+              top: '41%', left: '46%',
+              short: 'Живая тень и микрорельеф кожи',
+              sub: 'Сохранены ресницы, пора и блик слезы',
+              title: '3. Мягкая теневая сторона лица',
+              desc: 'Половина лица со стороны окна остаётся в полутени — именно градиент от света к тени даёт настоящий объём скул, влажный блик слезы и живую текстуру кожи.',
+              prompt: 'gentle shadow falloff on the window-facing cheek preserving natural skin micro-texture, eyelashes, and subtle glistening tear'
+            }
+          ]
+        },
+        texture: {
+          img: 'assets/semeynye-tsennosti-adelaida.jpg',
+          pos: 'center 28%',
+          points: [
+            {
+              top: '35%', left: '57%',
+              short: 'Благородный возраст без авто-омоложения',
+              sub: 'Живые морщинки у глаз и естественная асимметрия',
+              title: '1. Запрет на «бьюти-фильтр» и сглаживание',
+              desc: 'Нейросети обучены автоматически «омолаживать» и разглаживать возрастные лица до пластика. Прямая связка authentic age lines + no beauty filter сохраняет характер и породу лица.',
+              prompt: 'dignified older woman with authentic fine expression lines, natural skin pores and subtle facial asymmetry, zero skin smoothing, no beauty filter'
+            },
+            {
+              top: '84%', left: '55%',
+              short: 'Тактильный ворс бархата и жемчуг',
+              sub: 'Разная физика отражения у кожи, ткани и камня',
+              title: '2. Контраст фактур: матовая кожа, бархат и жемчуг',
+              desc: 'Кадр выглядит дорого, когда материалы по-разному ловят свет: бархат поглощает его и светится только на сгибах, жемчуг даёт мягкий перламутровый блик, а кожа остаётся естественно матовой.',
+              prompt: 'deep emerald crushed velvet dress with visible pile texture, soft pearlescent luster on pearl necklace, natural candlelit specular highlights'
+            },
+            {
+              top: '75%', left: '15%',
+              short: 'Живое пламя свечей и тёплое боке',
+              sub: 'Единая тёплая температура без белой студийной заливки',
+              title: '3. Честный камерный свет свечей',
+              desc: 'Никакого скрытого белого прожектора спереди: лицо освещено только тёплым живым пламенем свечей на 85mm объективе с глубокими бархатными тенями в глубине комнаты.',
+              prompt: 'intimate warm candlelight illumination only, deep rich ambient shadows in background, shot on 85mm f/2.0, subtle 35mm film grain'
+            }
+          ]
+        }
+      };
+
+      var currentSpotCase = 'warmcool';
+      var currentSpotIdx = 0;
+
+      function renderSpotCase() {
+        var data = spotCases[currentSpotCase];
+        var img = document.getElementById('spotImg');
+        img.src = data.img;
+        img.style.objectPosition = data.pos;
+
+        var pins = document.querySelectorAll('[data-spot-pin]');
+        pins.forEach(function (pin, i) {
+          var pt = data.points[i];
+          pin.style.top = pt.top;
+          pin.style.left = pt.left;
+        });
+
+        var list = document.getElementById('spotButtons');
+        list.innerHTML = '';
+        data.points.forEach(function (pt, i) {
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'spot-btn' + (i === currentSpotIdx ? ' is-active' : '');
+          b.innerHTML =
+            '<span class="spot-btn-num">' + (i + 1) + '</span>' +
+            '<span><strong class="spot-btn-title">' + pt.short + '</strong>' +
+            '<span class="spot-btn-sub">' + pt.sub + '</span></span>';
+          b.addEventListener('click', function () {
+            currentSpotIdx = i;
+            updateSpotActive();
+          });
+          list.appendChild(b);
+        });
+
+        updateSpotActive();
+      }
+
+      function updateSpotActive() {
+        var data = spotCases[currentSpotCase];
+        var pt = data.points[currentSpotIdx];
+        var ring = document.getElementById('spotRing');
+        ring.style.top = pt.top;
+        ring.style.left = pt.left;
+
+        document.querySelectorAll('[data-spot-pin]').forEach(function (pin, i) {
+          pin.classList.toggle('is-active', i === currentSpotIdx);
+        });
+        document.querySelectorAll('#spotButtons .spot-btn').forEach(function (btn, i) {
+          btn.classList.toggle('is-active', i === currentSpotIdx);
+        });
+
+        document.getElementById('spotDetailTitle').textContent = pt.title;
+        document.getElementById('spotDetailDesc').textContent = pt.desc;
+        document.getElementById('spotPromptText').textContent = pt.prompt;
+        document.getElementById('spotCopyBtn').setAttribute('data-copy', pt.prompt);
+      }
+
+      document.querySelectorAll('[data-spot-pin]').forEach(function (pin) {
+        pin.addEventListener('click', function () {
+          currentSpotIdx = parseInt(pin.getAttribute('data-spot-pin'), 10) || 0;
+          updateSpotActive();
+        });
+      });
+
+      document.querySelectorAll('[data-spot-case]').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          document.querySelectorAll('[data-spot-case]').forEach(function (t) { t.classList.remove('is-active'); });
+          tab.classList.add('is-active');
+          currentSpotCase = tab.getAttribute('data-spot-case');
+          currentSpotIdx = 0;
+          renderSpotCase();
+        });
+      });
+
+      renderSpotCase();
+
+      // 3. Витрина 4 объективов
+      var lensCards = document.querySelectorAll('#lensGrid .lens-card');
+      lensCards.forEach(function (card) {
+        card.addEventListener('click', function () {
+          lensCards.forEach(function (c) {
+            c.classList.remove('is-active');
+            var st = c.querySelector('.lens-state');
+            if (st) st.textContent = 'Выбрать';
+          });
+          card.classList.add('is-active');
+          var activeSt = card.querySelector('.lens-state');
+          if (activeSt) activeSt.textContent = 'Выбрано ✓';
+
+          var title = card.getAttribute('data-lens-title');
+          var code = card.getAttribute('data-lens-code');
+          document.getElementById('lensActiveLabel').textContent = 'Выбрано: ' + title;
+          document.getElementById('lensActiveCode').textContent = code;
+          document.getElementById('lensCopyBtn').setAttribute('data-copy', code);
+        });
+      });
+
+      // 4. Живой конструктор фото-промпта
+      var bState = {
+        light: 'soft overcast window daylight from the left, gentle natural shadow falloff on the far cheek',
+        optic: '85mm lens at f/2.0, intimate portrait compression, creamy bokeh',
+        skin: 'unretouched natural skin with visible pores and subtle asymmetry, no beauty filter'
+      };
+
+      var inSubject = document.getElementById('inSubject');
+      var inSetting = document.getElementById('inSetting');
+      var bOutput = document.getElementById('bOutput');
+      var bCopyBtn = document.getElementById('bCopyBtn');
+
+      function esc(str) {
+        return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      }
+
+      function renderBuilder() {
+        var subjVal = (inSubject.value || '').trim();
+        var setVal = (inSetting.value || '').trim();
+
+        var subjHtml = subjVal
+          ? '<span class="tok-hi">' + esc(subjVal) + '</span>'
+          : '<span class="tok-var">[возраст, герой, поза и одежда — например: 30yo woman in burgundy wool coat]</span>';
+        var setHtml = setVal
+          ? '<span class="tok-hi">' + esc(setVal) + '</span>'
+          : '<span class="tok-var">[локация и деталь переднего плана — например: quiet evening cafe, blurred glass in foreground]</span>';
+
+        var subjRaw = subjVal || '[30yo woman in burgundy wool coat, natural candid expression]';
+        var setRaw = setVal || '[quiet evening cafe, subtle out-of-focus foreground detail]';
+
+        bOutput.innerHTML =
+          'Preserve exact facial features, bone structure, eyes, and natural asymmetry from reference image.\n\n' +
+          'Subject: ' + subjHtml + '.\n' +
+          'Setting: ' + setHtml + '.\n' +
+          'Lighting: <span class="tok-hi">' + esc(bState.light) + '</span>.\n' +
+          'Texture: <span class="tok-hi">' + esc(bState.skin) + '</span>.\n' +
+          'Camera: shot on <span class="tok-hi">' + esc(bState.optic) + '</span>, candid editorial photograph, subtle 35mm film grain --ar 9:16 --raw';
+
+        var rawFull =
+          'Preserve exact facial features, bone structure, eyes, and natural asymmetry from reference image. ' +
+          'Subject: ' + subjRaw + '. ' +
+          'Setting: ' + setRaw + '. ' +
+          'Lighting: ' + bState.light + '. ' +
+          'Texture: ' + bState.skin + '. ' +
+          'Camera: shot on ' + bState.optic + ', candid editorial photograph, subtle 35mm film grain --ar 9:16 --raw';
+
+        bCopyBtn.setAttribute('data-copy', rawFull);
+      }
+
+      document.querySelectorAll('[data-b-group]').forEach(function (group) {
+        var key = group.getAttribute('data-b-group');
+        var chips = group.querySelectorAll('.chip');
+        chips.forEach(function (chip) {
+          chip.addEventListener('click', function () {
+            chips.forEach(function (c) { c.classList.remove('is-active'); });
+            chip.classList.add('is-active');
+            bState[key] = chip.getAttribute('data-val');
+
+            if (key === 'light') {
+              var img = document.getElementById('bPreviewImg');
+              img.src = chip.getAttribute('data-img');
+              img.style.objectPosition = chip.getAttribute('data-pos') || 'center 25%';
+              document.getElementById('bPreviewTitle').textContent = chip.getAttribute('data-title');
+              document.getElementById('bPreviewDesc').textContent = chip.getAttribute('data-desc');
+            }
+            renderBuilder();
+          });
+        });
+      });
+
+      inSubject.addEventListener('input', renderBuilder);
+      inSetting.addEventListener('input', renderBuilder);
+      renderBuilder();
+
+      // 5. Интерактивный чек-лист со шкалой готовности
+      var checkItems = document.querySelectorAll('[data-check-item]');
+      var verdicts = [
+        'Отмечайте пункты слева перед отправкой промпта в генерацию.',
+        'Начало положено — проверьте свет, оптику и защиту фактуры кожи.',
+        'Уже лучше, но нейросеть ещё может сгладить кожу или прилепить героя к фону.',
+        'Половина готова — дожмите объектив и направление теней.',
+        'Почти кино: проверьте ещё 2 пункта, чтобы не потерять фактуру.',
+        'Отлично! Остался один финальный штрих перед запуском.',
+        'Кадр полностью защищён от ИИ-пластика — можно запускать генерацию ✓'
+      ];
+
+      function syncChecklist() {
+        var done = 0;
+        checkItems.forEach(function (row) {
+          if (row.classList.contains('is-checked')) done++;
+        });
+        document.getElementById('scoreNum').textContent = done + ' из ' + checkItems.length;
+        document.getElementById('scoreBar').style.width = Math.round((done / checkItems.length) * 100) + '%';
+        document.getElementById('scoreText').textContent = verdicts[done] || verdicts[0];
+      }
+
+      checkItems.forEach(function (row) {
+        row.addEventListener('click', function () {
+          row.classList.toggle('is-checked');
+          syncChecklist();
+        });
+      });
+
+      document.getElementById('resetCheckBtn').addEventListener('click', function () {
+        checkItems.forEach(function (row) { row.classList.remove('is-checked'); });
+        syncChecklist();
+      });
+    })();
+  </script>
+</body>
+</html>

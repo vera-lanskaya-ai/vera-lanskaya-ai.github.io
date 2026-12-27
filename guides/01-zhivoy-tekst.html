@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0a0c">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0a0c'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='18' fill='%23d8b888'%3EV%3C/text%3E%3C/svg%3E">
+  <title>Живой текст без ИИ-штампов — Гайд студии Vera Lanskaya AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Literata:ital,wght@0,300..500;1,300..500&display=swap">
+  <link rel="stylesheet" href="guide-web-v5.css">
+<link rel="canonical" href="https://vera-lanskaya-ai.ru/guides/01-zhivoy-tekst.html">
+  <!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){
+try{var c=JSON.parse(localStorage.getItem("vl.analytics.choice"));if(c&&c.data===false&&c.time&&c.time+90*86400000>Date.now()){window.__vlOptOut=true;return;}}catch(err){}
+m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();
+for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+if(!window.__vlOptOut){
+ym(115186496, "init", { clickmap:true, trackLinks:true, accurateTrackBounce:true });
+ym(115183781, "init", { clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:false });
+}
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/115186496" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<noscript><div><img src="https://mc.yandex.ru/watch/115183781" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<link rel="stylesheet" href="/assets/choice.css?v=3">
+</head>
+<body>
+
+  <header class="s-head">
+    <div class="s-head-in">
+      <a class="s-logo" href="../gaidy.html">VERA<span>.AI</span></a>
+      <nav class="s-nav" aria-label="Разделы гайда">
+        <a href="../gaidy.html">← Все гайды</a>
+        <a href="#cases">Было / Стало</a>
+        <a href="#stamps">10 примет</a>
+        <a href="#dictionary">Словарь</a>
+        <a href="#builder">Конструктор</a>
+        <a href="#checklist">Чек-лист</a>
+      </nav>
+      <a class="s-cta-top" href="pdf/01_zhivoy_tekst_lookbook_v5.pdf" target="_blank" rel="noopener">Скачать PDF-лукбук ↓</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <nav class="crumbs" aria-label="Навигация">
+      <a href="../gaidy.html">Библиотека гайдов</a>
+      <span>/</span>
+      <strong>Выпуск 01 · Живой текст без ИИ-штампов</strong>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-split">
+        <div>
+          <h1>Живой текст: <em>как убрать следы нейросети</em></h1>
+          <p class="lead">Нейросеть пишет сразу «для всех» — поэтому вместо конкретики лезут пустые разгоны, тройки эпитетов и казённые глаголы. На трёх рабочих жанрах разбираем, как вернуть тексту голос одного человека и защитить реальные цифры.</p>
+
+          <div class="utp-row">
+            <span class="utp-pill gold">3 жанра: пост, письмо, отклик</span>
+            <span class="utp-pill">Словарь стоп-слов с фильтром</span>
+            <span class="utp-pill">Конструктор промпта-редактора</span>
+          </div>
+
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#builder">Собрать промпт правки ↓</a>
+            <a class="btn btn-wine" href="#cases">Смотреть разборы «Было / Стало»</a>
+            <a class="btn btn-ghost" href="pdf/01_zhivoy_tekst_lookbook_v5.pdf" target="_blank" rel="noopener">PDF-версия (12 стр.)</a>
+          </div>
+        </div>
+
+        <div class="hero-pair">
+          <figure class="hero-frame is-plastic">
+            <span class="frame-tag bad">✗ Письмо бренду</span>
+            <img src="assets/g01/g01-envelope-letter.jpg" alt="Женская рука на плотном конверте при свече" style="object-position: center 45%;">
+            <figcaption class="frame-foot">Первая фраза — суть предложения, последняя — день и следующий шаг.</figcaption>
+          </figure>
+          <figure class="hero-frame is-cinema">
+            <span class="frame-tag good">✓ Живой диалог</span>
+            <img src="assets/g01/g01-dialog-table.jpg" alt="Разговор двух героев за столом" style="object-position: center 22%;">
+            <figcaption class="frame-foot">Каждое предложение сообщает читателю факт, которого он ещё не знал.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="cases">
+      <div class="sec-head">
+        <h2 class="sec-h">Три жанра <em>«Было / Стало» с подсветкой правок</em></h2>
+        <p class="sec-sub">Переключайте вкладки: красным выделены обороты, которые выдают машину, зелёным — конкретика, сроки и цифры. Под каждым разбором можно забрать готовую команду для правки.</p>
+      </div>
+
+      <div class="tap-bar">
+        <div class="seg-tabs" role="tablist" aria-label="Выбор жанра">
+          <button class="seg-tab is-active" type="button" data-case="post">1. Пост в канал / Threads</button>
+          <button class="seg-tab" type="button" data-case="letter">2. Деловое письмо бренду</button>
+          <button class="seg-tab" type="button" data-case="reply">3. Отклик на заказ с телефона</button>
+        </div>
+
+        <div class="view-pills" aria-label="Режим просмотра">
+          <button class="view-pill is-active" type="button" data-tview="both">Оба варианта</button>
+          <button class="view-pill" type="button" data-tview="before">Крупно: «Было»</button>
+          <button class="view-pill" type="button" data-tview="after">Крупно: «Стало»</button>
+        </div>
+      </div>
+
+      <div class="text-cmp-grid" id="tcmpStage" data-mode="both" style="margin-bottom: 18px;">
+        <div class="tcmp-card is-before">
+          <div class="tcmp-head">
+            <span id="tcBeforeTitle">✗ Было · 5 примет ИИ</span>
+          </div>
+          <div class="tcmp-body" id="tcBeforeBody"></div>
+          <div class="tcmp-notes" id="tcBeforeChips"></div>
+        </div>
+
+        <div class="tcmp-card is-after">
+          <div class="tcmp-head">
+            <span id="tcAfterTitle">✓ Стало · 1 сцена и цифры</span>
+          </div>
+          <div class="tcmp-body" id="tcAfterBody"></div>
+          <div class="tcmp-notes" id="tcAfterChips"></div>
+        </div>
+      </div>
+
+      <div class="compare-workbench">
+        <figure class="tcmp-photo">
+          <img id="tcImg" src="assets/g01/g01-date-story.jpg" alt="Иллюстрация жанра" style="object-position: center 25%;">
+        </figure>
+
+        <div class="cmp-details">
+          <div class="diff-box good">
+            <div class="diff-title" id="tcRuleTitle">Порядок для поста</div>
+            <p class="diff-text" id="tcRuleText"></p>
+          </div>
+
+          <div class="prompt-card">
+            <div class="prompt-top">
+              <span class="prompt-title" id="tcPromptTitle">Промпт правки под пост</span>
+              <button class="copy-btn" type="button" id="tcCopyBtn" data-copy="">
+                <span>Скопировать промпт</span>
+              </button>
+            </div>
+            <div class="prompt-body" id="tcPromptBody"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="stamps">
+      <div class="sec-head">
+        <h2 class="sec-h">10 примет, <em>по которым читатель слышит бота</em></h2>
+        <p class="sec-sub">Сильные приметы (1–5) правим с первого появления. Слабые (одно тире, пассив или «очень») трогаем, только если они сбились в кучу рядом с другими штампами.</p>
+      </div>
+
+      <div class="signs-grid">
+        <div class="sign-card">
+          <div class="sign-num">01</div>
+          <div>
+            <strong>Ложное противопоставление</strong>
+            <div class="sign-bad">✗ «Это не просто инструмент, а настоящий прорыв»</div>
+            <div class="sign-fix">✓ Сразу назовите суть, если с вами никто не спорил.</div>
+          </div>
+        </div>
+        <div class="sign-card">
+          <div class="sign-num">02</div>
+          <div>
+            <strong>Объявленная честность</strong>
+            <div class="sign-bad">✗ «Скажу честно», «Если честно», «Как есть»</div>
+            <div class="sign-fix">✓ Уберите вступление и сразу напишите факт.</div>
+          </div>
+        </div>
+        <div class="sign-card">
+          <div class="sign-num">03</div>
+          <div>
+            <strong>Самопохвала подачи</strong>
+            <div class="sign-bad">✗ «Коротко и по делу», «Без воды», «По полочкам»</div>
+            <div class="sign-fix">✓ Пользу видно по первым двум строчкам, не по анонсу.</div>
+          </div>
+        </div>
+        <div class="sign-card">
+          <div class="sign-num">04</div>
+          <div>
+            <strong>Пустой разгон</strong>
+            <div class="sign-bad">✗ «Давайте разберёмся», «Важно понимать, что»</div>
+            <div class="sign-fix">✓ Вырежьте первый абзац и начните со второго.</div>
+          </div>
+        </div>
+        <div class="sign-card">
+          <div class="sign-num">05</div>
+          <div>
+            <strong>Оценки без доказательств</strong>
+            <div class="sign-bad">✗ «Уникальный подход», «В кратчайшие сроки»</div>
+            <div class="sign-fix">✓ Поставьте цифру, точный срок или пример работы.</div>
+          </div>
+        </div>
+        <div class="sign-card">
+          <div class="sign-num">06</div>
+          <div>
+            <strong>Канцелярит и пассив</strong>
+            <div class="sign-bad">✗ «Осуществлять», «в рамках», «будет выполнена»</div>
+            <div class="sign-fix">✓ Назовите действие глаголом: «сделаю», «пришлю».</div>
+          </div>
+        </div>
+        <div class="sign-card">
+          <div class="sign-num">07</div>
+          <div>
+            <strong>Закрывающая фраза-эхо</strong>
+            <div class="sign-bad">✗ «Вот в чём главный плюс», «Это и есть результат»</div>
+            <div class="sign-fix">✓ Удалите последнюю строку абзаца целиком.</div>
+          </div>
+        </div>
+        <div class="sign-card">
+          <div class="sign-num">08</div>
+          <div>
+            <strong>Тройки ради ритма</strong>
+            <div class="sign-bad">✗ «Быстро, удобно и надёжно»</div>
+            <div class="sign-fix">✓ Оставьте одно свойство, которое докажете делом.</div>
+          </div>
+        </div>
+        <div class="sign-card">
+          <div class="sign-num">09</div>
+          <div>
+            <strong>Реплики чат-бота</strong>
+            <div class="sign-bad">✗ «Отличный вопрос!», «Надеюсь, это поможет»</div>
+            <div class="sign-fix">✓ Вычёркивайте сразу, ничего вместо них не ставьте.</div>
+          </div>
+        </div>
+        <div class="sign-card">
+          <div class="sign-num">10</div>
+          <div>
+            <strong>Шаблонная разметка</strong>
+            <div class="sign-bad">✗ Жирные метки и эмодзи в начале каждой строки</div>
+            <div class="sign-fix">✓ Склейте в короткие абзацы, как в обычном чате.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="algo-layout" id="dictionary">
+        <div>
+          <div class="tap-bar" style="margin-bottom: 14px;">
+            <div class="view-pills" id="dictFilters" aria-label="Фильтр стоп-слов">
+              <button class="view-pill is-active" type="button" data-dcat="all">Все группы</button>
+              <button class="view-pill" type="button" data-dcat="kanz">Канцелярит</button>
+              <button class="view-pill" type="button" data-dcat="intro">Разгон</button>
+              <button class="view-pill" type="button" data-dcat="hype">Оценки</button>
+              <button class="view-pill" type="button" data-dcat="self">Самореклама</button>
+              <button class="view-pill" type="button" data-dcat="bot">Бот-финал</button>
+            </div>
+          </div>
+
+          <div class="stop-table-wrap">
+            <table class="stop-table" id="stopTable">
+              <thead>
+                <tr>
+                  <th>Группа</th>
+                  <th>Убираем ✗</th>
+                  <th>Меняем на ✓</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-dcat="kanz">
+                  <td><strong>Канцелярит</strong></td>
+                  <td><span class="strike-code">является</span> <span class="strike-code">в рамках</span> <span class="strike-code">осуществлять</span></td>
+                  <td>«сделаю», «работает», «пришлю»</td>
+                </tr>
+                <tr data-dcat="intro">
+                  <td><strong>Разгон</strong></td>
+                  <td><span class="strike-code">стоит отметить</span> <span class="strike-code">давайте разберёмся</span></td>
+                  <td>Начать сразу с факта или вопроса</td>
+                </tr>
+                <tr data-dcat="self">
+                  <td><strong>Самореклама</strong></td>
+                  <td><span class="strike-code">без воды</span> <span class="strike-code">честно говоря</span></td>
+                  <td>Польза без предварительного анонса</td>
+                </tr>
+                <tr data-dcat="hype">
+                  <td><strong>Оценки</strong></td>
+                  <td><span class="strike-code">уникальный</span> <span class="strike-code">эффективный</span> <span class="strike-code">лучший</span></td>
+                  <td>Число, срок, ссылка или пример</td>
+                </tr>
+                <tr data-dcat="intro">
+                  <td><strong>Время</strong></td>
+                  <td><span class="strike-code">в современном мире</span> <span class="strike-code">на сегодняшний день</span></td>
+                  <td>Точная дата или слово «сейчас»</td>
+                </tr>
+                <tr data-dcat="hype">
+                  <td><strong>Продажи</strong></td>
+                  <td><span class="strike-code">кратчайшие сроки</span> <span class="strike-code">гибкая система</span></td>
+                  <td>Конкретный срок, формат и цена</td>
+                </tr>
+                <tr data-dcat="bot">
+                  <td><strong>Бот-финал</strong></td>
+                  <td><span class="strike-code">надеюсь поможет</span> <span class="strike-code">обращайтесь</span></td>
+                  <td>Один вопрос или понятный следующий шаг</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="algo-list">
+            <div class="algo-step">
+              <div class="algo-step-n">1</div>
+              <div><strong>Найдите штампы по всему абзацу</strong><p>Смотрите на повторы и форму: три одинаковых примера и мораль в конце заметнее отдельного слова.</p></div>
+            </div>
+            <div class="algo-step">
+              <div class="algo-step-n">2</div>
+              <div><strong>Перепишите вокруг одной мысли</strong><p>Если не хватает реальных цифр, поставьте <code>[ВПИСАТЬ: …]</code>. Ничего не выдумывайте за автора.</p></div>
+            </div>
+            <div class="algo-step">
+              <div class="algo-step-n">3</div>
+              <div><strong>Сверьте факты и прочтите вслух</strong><p>Имена, даты и цены не должны сдвинуться. Где споткнулся язык — там остался мусор.</p></div>
+            </div>
+            <div class="algo-step">
+              <div class="algo-step-n">4</div>
+              <div><strong>Проверьте, не стало ли пресно</strong><p>Поставьте короткую фразу рядом с длинной и оставьте одно живое «я» или «вы». Тире (1–2 на абзац) оставляйте.</p></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cmp-details">
+          <figure class="hero-frame is-cinema" style="aspect-ratio: 4/4.3;">
+            <span class="frame-tag good">Тест ножниц · −30% лишнего</span>
+            <img src="assets/g01/g01-scissors-coffee.jpg" alt="Героиня с кружкой кофе и ножницами за столом" style="object-position: center 20%;">
+            <figcaption class="frame-foot">Вычеркните спорную строку целиком. Если смысл на месте — обратно не возвращайте.</figcaption>
+          </figure>
+
+          <figure class="hero-frame" style="aspect-ratio: 4/3.6;">
+            <span class="frame-tag good">Характер автора</span>
+            <img src="assets/g01/g01-cat-character.jpg" alt="Кот Зефир крупным планом" style="object-position: center 25%;">
+            <figcaption class="frame-foot">Смайлики не спасают пустой текст. Работает конкретная деталь — бордовый бант, 6 минут, хруст бумаги.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="builder">
+      <div class="sec-head">
+        <h2 class="sec-h">Живой конструктор <em>промпта-редактора</em></h2>
+        <p class="sec-sub">Выберите жанр и подачу, а ниже при желании вставьте свой черновик — готовая команда с защитой цифр и пометками <code>[ВПИСАТЬ: …]</code> соберётся сразу.</p>
+      </div>
+
+      <div class="builder-wrap">
+        <div class="builder-grid">
+          <div>
+            <div class="b-step">
+              <span class="b-label">1. Жанр текста</span>
+              <div class="chip-group" data-tgroup="genre">
+                <button class="chip is-active" type="button" data-val="пост для Telegram-канала или Threads">Пост / Threads</button>
+                <button class="chip" type="button" data-val="деловое письмо бренду или клиенту">Письмо бренду</button>
+                <button class="chip" type="button" data-val="короткий отклик на заказ, который прочитают с телефона">Отклик на заказ</button>
+                <button class="chip" type="button" data-val="описание услуги или карточки товара">Описание услуги</button>
+              </div>
+            </div>
+
+            <div class="b-step">
+              <span class="b-label">2. Подача</span>
+              <div class="chip-group" data-tgroup="tone">
+                <button class="chip is-active" type="button" data-val="спокойный разговорный тон, как заметка знакомому коллеге">Разговорно, спокойно</button>
+                <button class="chip" type="button" data-val="собранный деловой тон без канцелярита и просительных фраз">Деловой, собранный</button>
+                <button class="chip" type="button" data-val="режим «ножницы»: сократи объём примерно на 30%, убери всё лишнее">Режим «Ножницы» (−30%)</button>
+              </div>
+            </div>
+
+            <div class="b-field">
+              <label for="inDraft">Ваш черновик (необязательно — можно оставить пустым)</label>
+              <textarea id="inDraft" placeholder="Вставьте абзац, который звучит как робот, и сразу скопируйте готовую команду справа"></textarea>
+            </div>
+          </div>
+
+          <div class="builder-preview-box">
+            <div class="prompt-card">
+              <div class="prompt-top">
+                <span class="prompt-title">Готовый промпт для любой модели</span>
+                <button class="copy-btn" type="button" id="tbCopyBtn" data-copy="">
+                  <span>Скопировать промпт</span>
+                </button>
+              </div>
+              <div class="prompt-body" id="tbOutput"></div>
+            </div>
+            <div class="rule-item">
+              <strong>Зачем строка про [ВПИСАТЬ: …]</strong>
+              <p>Без неё модель придумывает опыт, сроки и цифры из головы. Метка заставляет её честно оставить место под ваши факты.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="checklist">
+      <div class="sec-head">
+        <h2 class="sec-h">Проверка текста <em>за 15 секунд до отправки</em></h2>
+        <p class="sec-sub">Отмечайте пункты кликом — шкала справа покажет, готов ли текст к публикации.</p>
+      </div>
+
+      <div class="checklist-grid">
+        <div class="check-list" id="checkList1">
+          <button class="check-row" type="button" data-check1>
+            <span class="check-box">✓</span>
+            <span class="check-text"><strong>Суть в первой строке</strong><span>Нет вступления про «современный мир» и «давайте разберёмся».</span></span>
+          </button>
+          <button class="check-row" type="button" data-check1>
+            <span class="check-box">✓</span>
+            <span class="check-text"><strong>Нет ложных противопоставлений и самопохвалы</strong><span>Вычищены конструкции «не X, а Y», «скажу честно», «коротко и по делу».</span></span>
+          </button>
+          <button class="check-row" type="button" data-check1>
+            <span class="check-box">✓</span>
+            <span class="check-text"><strong>Цифры и примеры вместо оценок</strong><span>Слова «уникальный» и «быстро» заменены на реальный срок, штуки или кейс.</span></span>
+          </button>
+          <button class="check-row" type="button" data-check1>
+            <span class="check-box">✓</span>
+            <span class="check-text"><strong>Убран канцелярит и фразы-эхо</strong><span>Нет «в рамках», «является», «осуществлять» и пустого вывода в конце абзаца.</span></span>
+          </button>
+          <button class="check-row" type="button" data-check1>
+            <span class="check-box">✓</span>
+            <span class="check-text"><strong>Без шаблонной разметки</strong><span>Лишние списки, жирные метки и тройки ради ритма убраны.</span></span>
+          </button>
+          <button class="check-row" type="button" data-check1>
+            <span class="check-box">✓</span>
+            <span class="check-text"><strong>Живой ритм при чтении вслух</strong><span>Короткие фразы чередуются со средними, тире не чаще 1–2 на абзац.</span></span>
+          </button>
+          <button class="check-row" type="button" data-check1>
+            <span class="check-box">✓</span>
+            <span class="check-text"><strong>Понятный финал</strong><span>В конце один конкретный шаг или вопрос — без морали и реплики бота.</span></span>
+          </button>
+        </div>
+
+        <div class="check-score-card">
+          <div class="prompt-title">Готовность текста</div>
+          <div class="score-num" id="scoreNum1">0 из 7</div>
+          <div class="progress-track"><div class="progress-bar" id="scoreBar1"></div></div>
+          <p class="sec-sub" id="scoreText1" style="font-size: 15px;">Отметьте пункты слева перед публикацией или отправкой клиенту.</p>
+          <div class="btn-row" style="margin-top: 6px;">
+            <button class="btn btn-ghost" type="button" id="resetCheckBtn1">Сбросить отметки</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-head">
+        <h2 class="sec-h">Вся серия из 8 гайдов <em>Vera Lanskaya AI</em></h2>
+        <p class="sec-sub">Два выпуска открыты бесплатно (01 и 04), остальные шесть можно забрать по отдельности или всей серией.</p>
+      </div>
+
+      <div class="shelf-grid">
+        <div class="shelf-card is-current">
+          <div class="shelf-cover">
+            <span class="shelf-badge">Вы читаете · 01</span>
+            <img src="assets/covers/cover-01-zhivoy-tekst.jpg" alt="Выпуск 01 — Живой текст без ИИ-штампов" style="object-position: center 22%;" loading="lazy">
+          </div>
+          <div class="shelf-body">
+            <strong>Живой текст без ИИ-штампов</strong>
+            <span>10 примет, словарь и правка</span>
+          </div>
+        </div>
+        <a class="shelf-card is-link" href="../gaidy.html#paid">
+          <div class="shelf-cover">
+            <span class="shelf-badge">02 · 490 ₽</span>
+            <img src="assets/covers/cover-02-ii-video.jpg" alt="Выпуск 02 — ИИ-видео и движение камеры" style="object-position: center 15%;" loading="lazy">
+          </div>
+          <div class="shelf-body">
+            <strong>ИИ-видео и движение камеры</strong>
+            <span>Движение без морфинга</span>
+          </div>
+        </a>
+        <a class="shelf-card is-link" href="../gaidy.html#paid">
+          <div class="shelf-cover">
+            <span class="shelf-badge">03 · 490 ₽</span>
+            <img src="assets/covers/cover-03-ii-agent.jpg" alt="Выпуск 03 — Свой ИИ-агент под проект" style="object-position: center 15%;" loading="lazy">
+          </div>
+          <div class="shelf-body">
+            <strong>Свой ИИ-агент под проект</strong>
+            <span>Память, правила и навыки</span>
+          </div>
+        </a>
+        <a class="shelf-card is-link is-free" href="04-zhivye-foto-i-svet.html">
+          <div class="shelf-cover">
+            <span class="shelf-badge is-free">04 · 0 ₽</span>
+            <img src="assets/covers/cover-04-zhivye-foto.jpg" alt="Выпуск 04 — Живые ИИ-фото и свет" style="object-position: center 8%;" loading="lazy">
+          </div>
+          <div class="shelf-body">
+            <strong>Живые ИИ-фото и свет</strong>
+            <span>Оптика, схемы и кожа</span>
+          </div>
+        </a>
+        <a class="shelf-card is-link" href="../gaidy.html#paid">
+          <div class="shelf-cover">
+            <span class="shelf-badge">05 · 490 ₽</span>
+            <img src="assets/covers/cover-05-ii-film.jpg" alt="Выпуск 05 — Короткий ИИ-фильм от идеи до монтажа" style="object-position: center 22%;" loading="lazy">
+          </div>
+          <div class="shelf-body">
+            <strong>Короткий ИИ-фильм от идеи до монтажа</strong>
+            <span>Кастинг, сцены и звук</span>
+          </div>
+        </a>
+        <a class="shelf-card is-link" href="../gaidy.html#paid">
+          <div class="shelf-cover">
+            <span class="shelf-badge">06 · 690 ₽</span>
+            <img src="assets/covers/cover-06-kamera-kompoziciya.jpg" alt="Выпуск 06 — Камера и киношная композиция в ИИ-видео" style="object-position: center 15%;" loading="lazy">
+          </div>
+          <div class="shelf-body">
+            <strong>Камера и киношная композиция в ИИ-видео</strong>
+            <span>3 плана глубины и движение</span>
+          </div>
+        </a>
+        <a class="shelf-card is-link" href="../gaidy.html#paid">
+          <div class="shelf-cover">
+            <span class="shelf-badge">07 · 690 ₽</span>
+            <img src="assets/covers/cover-07-mimika-facs.jpg" alt="Выпуск 07 — Живая мимика и эмоции по FACS" style="object-position: center 15%;" loading="lazy">
+          </div>
+          <div class="shelf-body">
+            <strong>Живая мимика и эмоции по FACS</strong>
+            <span>Мышцы лица вместо ярлыков</span>
+          </div>
+        </a>
+        <a class="shelf-card is-link" href="../gaidy.html#paid">
+          <div class="shelf-cover">
+            <span class="shelf-badge">08 · 990 ₽</span>
+            <img src="assets/covers/cover-08-stabilnyi-personazh.jpg" alt="Выпуск 08 — Стабильный ИИ-персонаж от кастинга до серии сцен" style="object-position: center 15%;" loading="lazy">
+          </div>
+          <div class="shelf-body">
+            <strong>Стабильный ИИ-персонаж от кастинга до серии сцен</strong>
+            <span>Флагман · серия сцен 1-в-1</span>
+          </div>
+        </a>
+      </div>
+
+      <div class="final-cta">
+        <div class="final-cta-copy">
+          <h3>Откройте второй бесплатный гайд или заберите всю библиотеку</h3>
+          <p>В Выпуске 04 разобраны схемы света, объективы и защита кожи от ИИ-пластика. А если нужен полный набор из 8 руководств — напишите в Telegram.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="04-zhivye-foto-i-svet.html">Открыть Выпуск 04 (0 ₽) →</a>
+          <a class="btn btn-wine" href="pdf/01_zhivoy_tekst_lookbook_v5.pdf" target="_blank" rel="noopener">Скачать PDF-лукбук</a>
+          <a class="btn btn-ghost" href="../gaidy.html">Все 8 гайдов</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+<footer class="s-foot">
+  <div class="s-foot-in">
+    <div>
+      <div>Vera Lanskaya AI · Все люди и сцены на сайте созданы нейросетью.</div>
+      <div class="s-foot-legal">ИП Малышев Евгений Сергеевич · ИНН 370104712809 · ОГРНИП 326508100679639 · E-mail: <a href="mailto:vera.lanskaya.studio@gmail.com">vera.lanskaya.studio@gmail.com</a> · Telegram: <a href="https://t.me/margarita_1003" target="_blank" rel="noopener">@margarita_1003</a> · Договор, безналичный расчёт, ЭДО.</div>
+      <div class="s-foot-legal">Информация на сайте носит справочный характер и не является публичной офертой (ст. 437 ГК РФ). <a href="../privacy.html" style="text-decoration:underline">Политика обработки персональных данных</a></div>
+    </div>
+    <div class="s-foot-links">
+      <a href="../index.html">Главная</a>
+      <a href="../uslugi.html">Все услуги</a>
+      <a href="../gaidy.html">Гайды</a>
+      <a href="../privacy.html">Конфиденциальность</a>
+      <a href="../pricing.md">Прайс (MD)</a>
+      <a href="https://t.me/veralanskaya_ai" target="_blank" rel="noopener">Telegram</a>
+      <a href="https://www.instagram.com/vera.lanskaya.ai/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.threads.com/@vera.lanskaya.ai" target="_blank" rel="noopener">Threads</a>
+    </div>
+  </div>
+</footer>
+  <script defer src="/assets/choice.js?v=4"></script>
+<script defer src="/assets/privacy-choice.js?v=4"></script>
+<script defer src="/assets/vl-goals-115183781.js?v=2"></script>
+  <script>
+    (function () {
+      function copyText(text, btn) {
+        var span = btn.querySelector('span') || btn;
+        var prev = btn.getAttribute('data-orig-label') || span.textContent;
+        btn.setAttribute('data-orig-label', prev);
+        function done() {
+          btn.classList.add('is-copied');
+          span.textContent = 'Скопировано ✓';
+          setTimeout(function () {
+            btn.classList.remove('is-copied');
+            span.textContent = prev;
+          }, 1900);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done).catch(function () { fb(text); done(); });
+        } else { fb(text); done(); }
+      }
+      function fb(text) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+      }
+      document.addEventListener('click', function (e) {
+        var btn = e.target.closest('.copy-btn');
+        if (!btn) return;
+        var t = btn.getAttribute('data-copy') || '';
+        if (t) copyText(t, btn);
+      });
+
+      var cases = {
+        post: {
+          beforeTitle: '✗ Было · 5 примет ИИ',
+          beforeHtml: '<span class="mark-bad">В современном мире</span> нейросети — это <span class="mark-bad">не просто инструмент, а настоящий прорыв</span>. <span class="mark-bad">Давайте разберёмся</span>, почему это важно. Во-первых, <strong>скорость:</strong> вы экономите ресурсы. Во-вторых, <strong>качество:</strong> всё выходит <span class="mark-bad">быстро, удобно и надёжно</span>. <span class="mark-bad">Вот в чём главный плюс!</span>',
+          beforeChips: [['− пустой разгон', 'minus'], ['− тройка качеств', 'minus'], ['− фраза-эхо', 'minus'], ['− жирные метки', 'minus']],
+          afterTitle: '✓ Стало · 1 сцена и цифры',
+          afterHtml: 'Вчера собирали обложку клиенту: два макета вручную заняли <span class="mark-good">40 минут</span>, третий с нейросетью — <span class="mark-good">6 минут</span>, но шрифт потом <span class="mark-good">15 минут</span> правили руками. Черновик выходит втрое быстрее, а финальную сборку всё равно дотягивает человек.',
+          afterChips: [['+ реальные минуты', 'plus'], ['+ живое наблюдение', 'plus'], ['+ без морали', 'plus']],
+          img: 'assets/g01/g01-date-story.jpg',
+          pos: 'center 25%',
+          ruleTitle: 'Порядок для поста',
+          ruleText: 'Начинайте с факта, сцены или вопроса. Заканчивайте последним конкретным наблюдением — без нравоучения и общего вывода.',
+          promptTitle: 'Промпт правки под пост',
+          prompt: 'Перепиши пост разговорно, как заметку знакомому: убери пустой разгон в начале, «не X, а Y», тройки эпитетов и мораль в конце. Оставь один конкретный пример и чередуй короткие фразы со средними. Если цифр не хватает, ставь [ВПИСАТЬ: …], ничего не выдумывай.\n\nТекст:\n[ВСТАВИТЬ ЧЕРНОВИК]'
+        },
+        letter: {
+          beforeTitle: '✗ Было · казённый шаблон',
+          beforeHtml: '<span class="mark-bad">Настоящим письмом направляем Вам</span> предложение <span class="mark-bad">в рамках взаимовыгодного сотрудничества</span>. Мы <span class="mark-bad">осуществляем уникальный подход</span> и гарантируем результат <span class="mark-bad">в кратчайшие сроки</span>. <span class="mark-bad">Будем рады ответить на любые вопросы!</span>',
+          beforeChips: [['− канцелярит', 'minus'], ['− оценка без факта', 'minus'], ['− нет шага', 'minus']],
+          afterTitle: '✓ Стало · суть и следующий шаг',
+          afterHtml: 'Анна, добрый день. Сделала <span class="mark-good">два видеоконцепта</span> под вашу осеннюю коллекцию: для Reels и для карточки товара, ссылки ниже. Если формат подходит, созвонимся <span class="mark-good">в четверг на 15 минут</span> и согласуем смету.',
+          afterChips: [['+ сразу суть', 'plus'], ['+ конкретный формат', 'plus'], ['+ день и длительность', 'plus']],
+          img: 'assets/g01/g01-envelope-letter.jpg',
+          pos: 'center 42%',
+          ruleTitle: 'Порядок для письма бренду',
+          ruleText: 'Короткое приветствие, сразу суть предложения, что именно сделано или приложено, и один понятный следующий шаг с днём и временем.',
+          promptTitle: 'Промпт правки под письмо',
+          prompt: 'Отредактируй деловое письмо: убери канцелярит («в рамках», «настоящим», «осуществлять») и просительный тон. Начни сразу с сути после приветствия, добавь конкретный формат и закончи одним вопросом о следующем шаге с датой. Факты не меняй, недостающее пометь [ВПИСАТЬ: …].\n\nТекст:\n[ВСТАВИТЬ ЧЕРНОВИК]'
+        },
+        reply: {
+          beforeTitle: '✗ Было · как у всех',
+          beforeHtml: '<span class="mark-bad">Здравствуйте! Меня зовут Вера, у меня большой опыт</span> в ИИ-видео. <span class="mark-bad">Изучила ваше ТЗ — интересная задача!</span> Гарантирую <span class="mark-bad">качество, сроки и креатив</span>. Готова обсудить!',
+          beforeChips: [['− пересказ ТЗ', 'minus'], ['− пустое «большой опыт»', 'minus'], ['− нет вопроса', 'minus']],
+          afterTitle: '✓ Стало · читается с телефона за 20 секунд',
+          afterHtml: 'Соберу ролик <span class="mark-good">20 сек за 3 дня</span>: 4 сцены, монтаж, титры и 2 правки. Похожая серия для бренда ухода дала <span class="mark-good">+30% к досмотрам</span> (ссылка). Если на упаковке мелкий текст, лучше проверить исходник заранее. <span class="mark-good">Пришлёте 2–3 фото товара?</span>',
+          afterChips: [['+ срок и состав', 'plus'], ['+ честный нюанс', 'plus'], ['+ 1 простой вопрос', 'plus']],
+          img: 'assets/g01/g01-auto-key.jpg',
+          pos: 'center 45%',
+          ruleTitle: 'Порядок для отклика с телефона',
+          ruleText: 'Что сделаете → похожий кейс с цифрой → один честный риск или условие → один вопрос. Пишите сплошным абзацем без списков и жирных меток.',
+          promptTitle: 'Промпт правки под отклик',
+          prompt: 'Перепиши отклик на заказ в один короткий абзац без списков и жирных меток, чтобы его удобно было прочитать с телефона. Убери приветственный пересказ ТЗ и фразу «большой опыт». Порядок: что сделаю и срок → похожий кейс → честный нюанс → один вопрос. Не придумывай цифры, ставь [ВПИСАТЬ: …].\n\nТекст:\n[ВСТАВИТЬ ЧЕРНОВИК]'
+        }
+      };
+
+      function renderCase(key) {
+        var c = cases[key];
+        if (!c) return;
+        document.getElementById('tcBeforeTitle').textContent = c.beforeTitle;
+        document.getElementById('tcBeforeBody').innerHTML = c.beforeHtml;
+        document.getElementById('tcBeforeChips').innerHTML = c.beforeChips.map(function (x) {
+          return '<span class="t-chip ' + x[1] + '">' + x[0] + '</span>';
+        }).join('');
+        document.getElementById('tcAfterTitle').textContent = c.afterTitle;
+        document.getElementById('tcAfterBody').innerHTML = c.afterHtml;
+        document.getElementById('tcAfterChips').innerHTML = c.afterChips.map(function (x) {
+          return '<span class="t-chip ' + x[1] + '">' + x[0] + '</span>';
+        }).join('');
+        var img = document.getElementById('tcImg');
+        img.src = c.img;
+        img.style.objectPosition = c.pos;
+        document.getElementById('tcRuleTitle').textContent = c.ruleTitle;
+        document.getElementById('tcRuleText').textContent = c.ruleText;
+        document.getElementById('tcPromptTitle').textContent = c.promptTitle;
+        document.getElementById('tcPromptBody').textContent = c.prompt;
+        document.getElementById('tcCopyBtn').setAttribute('data-copy', c.prompt);
+      }
+
+      document.querySelectorAll('[data-case]').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          document.querySelectorAll('[data-case]').forEach(function (t) { t.classList.remove('is-active'); });
+          tab.classList.add('is-active');
+          renderCase(tab.getAttribute('data-case'));
+        });
+      });
+      var tcmpStage = document.getElementById('tcmpStage');
+      document.querySelectorAll('[data-tview]').forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          document.querySelectorAll('[data-tview]').forEach(function (p) { p.classList.remove('is-active'); });
+          pill.classList.add('is-active');
+          if (tcmpStage) tcmpStage.setAttribute('data-mode', pill.getAttribute('data-tview'));
+        });
+      });
+      renderCase('post');
+
+      // Словарь фильтр
+      document.querySelectorAll('#dictFilters [data-dcat]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('#dictFilters [data-dcat]').forEach(function (b) { b.classList.remove('is-active'); });
+          btn.classList.add('is-active');
+          var cat = btn.getAttribute('data-dcat');
+          document.querySelectorAll('#stopTable tbody tr').forEach(function (tr) {
+            tr.classList.toggle('is-hidden', cat !== 'all' && tr.getAttribute('data-dcat') !== cat);
+          });
+        });
+      });
+
+      // Конструктор
+      var tState = {
+        genre: 'пост для Telegram-канала или Threads',
+        tone: 'спокойный разговорный тон, как заметка знакомому коллеге'
+      };
+      var inDraft = document.getElementById('inDraft');
+      var tbOutput = document.getElementById('tbOutput');
+      var tbCopyBtn = document.getElementById('tbCopyBtn');
+      function renderBuilder() {
+        var draft = (inDraft.value || '').trim() || '[ВСТАВИТЬ ЧЕРНОВИК]';
+        var txt =
+          'Отредактируй ' + tState.genre + ' — нужен ' + tState.tone + '.\n\n' +
+          'Правила:\n' +
+          '1. Убери ИИ-штампы: «не просто X, а Y», «скажу честно», «без воды», пустые разгоны, оценки без фактов, канцелярит, фразы-эхо, тройки эпитетов, реплики бота и жирные метки.\n' +
+          '2. Не меняй факты, имена, даты и цены.\n' +
+          '3. Не выдумывай детали: где не хватает данных, ставь [ВПИСАТЬ: …].\n' +
+          '4. Сохрани живой ритм: короткая фраза рядом со средней, 1–2 тире на абзац.\n\n' +
+          'Верни чистый текст и 3 короткие строки — что поменяла.\n\n' +
+          'Текст:\n' + draft;
+        tbOutput.textContent = txt;
+        tbCopyBtn.setAttribute('data-copy', txt);
+      }
+      document.querySelectorAll('[data-tgroup]').forEach(function (group) {
+        var key = group.getAttribute('data-tgroup');
+        var chips = group.querySelectorAll('.chip');
+        chips.forEach(function (chip) {
+          chip.addEventListener('click', function () {
+            chips.forEach(function (c) { c.classList.remove('is-active'); });
+            chip.classList.add('is-active');
+            tState[key] = chip.getAttribute('data-val');
+            renderBuilder();
+          });
+        });
+      });
+      inDraft.addEventListener('input', renderBuilder);
+      renderBuilder();
+
+      // Чек-лист
+      var items = document.querySelectorAll('[data-check1]');
+      var verdicts = [
+        'Отметьте пункты слева перед публикацией или отправкой клиенту.',
+        'Начало есть — проверьте первую строку и канцелярит.',
+        'Уже чище, но проверьте оценки без цифр и хвост абзаца.',
+        'Половина пути — прочтите вслух и срежьте повторы.',
+        'Почти готово: вычистите оставшиеся 3 приметы.',
+        'Два штриха — и текст звучит живо.',
+        'Остался один пункт до чистой отправки.',
+        'Готово: текст читается как живая речь одного человека ✓'
+      ];
+      function sync() {
+        var n = 0;
+        items.forEach(function (r) { if (r.classList.contains('is-checked')) n++; });
+        document.getElementById('scoreNum1').textContent = n + ' из ' + items.length;
+        document.getElementById('scoreBar1').style.width = Math.round((n / items.length) * 100) + '%';
+        document.getElementById('scoreText1').textContent = verdicts[n] || verdicts[0];
+      }
+      items.forEach(function (r) {
+        r.addEventListener('click', function () { r.classList.toggle('is-checked'); sync(); });
+      });
+      document.getElementById('resetCheckBtn1').addEventListener('click', function () {
+        items.forEach(function (r) { r.classList.remove('is-checked'); });
+        sync();
+      });
+    })();
+  </script>
+</body>
+</html>

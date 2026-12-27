@@ -18,6 +18,19 @@ const THREADS_URL = 'https://www.threads.com/@vera.lanskaya.ai';
 const WORKS = [
   /* ---- РЕКЛАМА ---- */
   {
+    "id": 72,
+    "block": "ad",
+    "aspect": 0.5625,
+    "type": "video",
+    "file": "works/auto-za-dva-storis.mp4",
+    "poster": "works/auto-za-dva-storis-cover.jpg",
+    "title": "За два сторис",
+    "category": "Авто / концепт рекламы",
+    "year": 2026,
+    "desc": "Премиальный авто-ролик с диалогом и сюжетным поворотом в шоуруме. Концепт, заказа не было.",
+    "controls": true
+  },
+  {
     "id": 40,
     "block": "ad",
     "aspect": 0.5625,
@@ -172,16 +185,40 @@ const WORKS = [
 
   /* ---- КИНО ---- */
   {
-    "id": 67,
+    "id": 81,
     "block": "cinema",
-    "aspect": 1.7777777777777777,
+    "aspect": 0.55814,
+    "type": "image",
+    "file": "works/posle-zakrytiya-k1-konvert.jpg",
+    "poster": "works/posle-zakrytiya-k1-konvert.jpg",
+    "title": "После закрытия. Ночной столик",
+    "category": "Кадр из фильма",
+    "year": 2026,
+    "desc": "Кадр из фильма «После закрытия»: ночной ресторан при свечах и разговор за столиком."
+  },
+  {
+    "id": 82,
+    "block": "cinema",
+    "aspect": 0.55814,
+    "type": "image",
+    "file": "works/posle-zakrytiya-k2-shef.jpg",
+    "poster": "works/posle-zakrytiya-k2-shef.jpg",
+    "title": "После закрытия. Шеф Виктор",
+    "category": "Кадр из фильма",
+    "year": 2026,
+    "desc": "Кадр из фильма «После закрытия»: шеф Виктор проверяет записи в пустом зале ресторана."
+  },
+  {
+    "id": 59,
+    "block": "cinema",
+    "aspect": 0.5625,
     "type": "video",
-    "file": "works/lishniy-2031.mp4",
-    "poster": "works/lishniy-2031-cover.jpg",
-    "title": "Лишний (2031)",
+    "file": "works/semeynye-tsennosti.mp4",
+    "poster": "works/semeynye-tsennosti-cover.jpg",
+    "title": "Семейные ценности",
     "category": "Короткометражный фильм",
     "year": 2026,
-    "desc": "Фантастический короткометражный фильм о мире 2031 года: живые эмоции, напряжение и кинематографичный звук.",
+    "desc": "Новогодний ужин в старом особняке, кот Герцог и семейный тост. Полный фильм с репликами и музыкой.",
     "controls": true
   },
   {
@@ -198,6 +235,43 @@ const WORKS = [
     "controls": true
   },
   {
+    "id": 78,
+    "block": "cinema",
+    "aspect": 0.564263,
+    "type": "image",
+    "file": "works/garantiya-k1-chasha.jpg",
+    "poster": "works/garantiya-k1-chasha.jpg",
+    "title": "Гарантия на вечность. Чаша",
+    "category": "Кадр из фильма",
+    "year": 2026,
+    "desc": "Кадр из короткометражного фильма «Гарантия на вечность»: встреча в шатре у каньона и древняя чаша."
+  },
+  {
+    "id": 67,
+    "block": "cinema",
+    "aspect": 1.7777777777777777,
+    "type": "video",
+    "file": "works/lishniy-2031.mp4",
+    "poster": "works/lishniy-2031-cover.jpg",
+    "title": "Лишний (2031)",
+    "category": "Короткометражный фильм",
+    "year": 2026,
+    "desc": "Фантастический короткометражный фильм о мире 2031 года: живые эмоции, напряжение и кинематографичный звук.",
+    "controls": true
+  },
+  {
+    "id": 80,
+    "block": "cinema",
+    "aspect": 0.564263,
+    "type": "image",
+    "file": "works/garantiya-k5-sdelka.jpg",
+    "poster": "works/garantiya-k5-sdelka.jpg",
+    "title": "Гарантия на вечность. Сделка",
+    "category": "Кадр из фильма",
+    "year": 2026,
+    "desc": "Кадр из фильма «Гарантия на вечность»: сделка в шатре, чаша и золотые часы на бархате."
+  },
+  {
     "id": 69,
     "block": "cinema",
     "aspect": 0.5625,
@@ -211,6 +285,42 @@ const WORKS = [
     "controls": true
   },
   {
+    "id": 73,
+    "block": "cinema",
+    "aspect": 0.565149136577708,
+    "type": "image",
+    "file": "works/ng-lena-dima-kuhnya.jpg",
+    "poster": "works/ng-lena-dima-kuhnya.jpg",
+    "title": "Это на Новый год! Лена и Дима",
+    "category": "Кадр из мультсериала",
+    "year": 2026,
+    "desc": "Кадр из кукольного новогоднего stop-motion сериала «Это на Новый год!»: ночь поделок и костюм гнома."
+  },
+  {
+    "id": 74,
+    "block": "cinema",
+    "aspect": 0.565149136577708,
+    "type": "image",
+    "file": "works/ng-zefir-kolpak.jpg",
+    "poster": "works/ng-zefir-kolpak.jpg",
+    "title": "Это на Новый год! Кот Зефир в колпаке",
+    "category": "Кадр из мультсериала",
+    "year": 2026,
+    "desc": "Кадр из кукольного новогоднего stop-motion сериала «Это на Новый год!»: кот Зефир у ёлки в красном колпаке."
+  },
+  {
+    "id": 84,
+    "block": "cinema",
+    "aspect": 0.565149,
+    "type": "image",
+    "file": "works/pervoe-svidanie-stolik.jpg",
+    "poster": "works/pervoe-svidanie-stolik.jpg",
+    "title": "Первое свидание. За столиком",
+    "category": "Кадр из 3D-мультфильма",
+    "year": 2026,
+    "desc": "Кадр из 3D-комедии «Первое свидание»: вечер в бистро, бургер и «я не голодна»."
+  },
+  {
     "id": 56,
     "block": "cinema",
     "aspect": 0.5625,
@@ -221,19 +331,6 @@ const WORKS = [
     "category": "Короткометражный фильм",
     "year": 2026,
     "desc": "Две незнакомки на зимней улице 1992 года. Новогодний короткометражный фильм с музыкой и репликами.",
-    "controls": true
-  },
-  {
-    "id": 59,
-    "block": "cinema",
-    "aspect": 0.5625,
-    "type": "video",
-    "file": "works/semeynye-tsennosti.mp4",
-    "poster": "works/semeynye-tsennosti-cover.jpg",
-    "title": "Семейные ценности",
-    "category": "Короткометражный фильм",
-    "year": 2026,
-    "desc": "Новогодний ужин в старом особняке, кот Герцог и семейный тост. Полный фильм с репликами и музыкой.",
     "controls": true
   },
   {
@@ -542,6 +639,90 @@ const WORKS = [
     "category": "ИИ-персонаж",
     "year": 2026,
     "desc": "Кукольный персонаж новогоднего stop-motion сериала «Это на Новый год!»."
+  },
+  {
+    "id": 75,
+    "block": "characters",
+    "aspect": 0.565149136577708,
+    "type": "image",
+    "file": "works/ng-tema-elka.jpg",
+    "poster": "works/ng-tema-elka.jpg",
+    "title": "Тёма. Это на Новый год!",
+    "category": "ИИ-персонаж",
+    "year": 2026,
+    "desc": "Кукольный персонаж новогоднего stop-motion сериала «Это на Новый год!»: Тёма у ёлки."
+  },
+  {
+    "id": 76,
+    "block": "characters",
+    "aspect": 0.565149136577708,
+    "type": "image",
+    "file": "works/ng-anya-elka.jpg",
+    "poster": "works/ng-anya-elka.jpg",
+    "title": "Аня. Это на Новый год!",
+    "category": "ИИ-персонаж",
+    "year": 2026,
+    "desc": "Кукольный персонаж новогоднего stop-motion сериала «Это на Новый год!»: Аня в гостиной у ёлки."
+  },
+  {
+    "id": 77,
+    "block": "characters",
+    "aspect": 0.565149136577708,
+    "type": "image",
+    "file": "works/ng-lena-kofe.jpg",
+    "poster": "works/ng-lena-kofe.jpg",
+    "title": "Лена. Это на Новый год!",
+    "category": "ИИ-персонаж",
+    "year": 2026,
+    "desc": "Кукольный персонаж новогоднего stop-motion сериала «Это на Новый год!»: Лена утром на кухне."
+  },
+  {
+    "id": 79,
+    "block": "characters",
+    "aspect": 0.564263,
+    "type": "image",
+    "file": "works/garantiya-k3-artur.jpg",
+    "poster": "works/garantiya-k3-artur.jpg",
+    "title": "Артур. Гарантия на вечность",
+    "category": "ИИ-персонаж",
+    "year": 2026,
+    "desc": "Персонаж короткометражного фильма «Гарантия на вечность»: антиквар Артур с золотыми часами."
+  },
+  {
+    "id": 83,
+    "block": "characters",
+    "aspect": 0.55814,
+    "type": "image",
+    "file": "works/posle-zakrytiya-k3-kristina.jpg",
+    "poster": "works/posle-zakrytiya-k3-kristina.jpg",
+    "title": "Кристина. После закрытия",
+    "category": "ИИ-персонаж",
+    "year": 2026,
+    "desc": "Героиня фильма «После закрытия»: ночной зал ресторана при свечах."
+  },
+  {
+    "id": 85,
+    "block": "characters",
+    "aspect": 0.5625,
+    "type": "image",
+    "file": "works/pervoe-svidanie-ksyusha.jpg",
+    "poster": "works/pervoe-svidanie-ksyusha.jpg",
+    "title": "Ксюша. Первое свидание",
+    "category": "3D-персонаж",
+    "year": 2026,
+    "desc": "Героиня 3D-комедии «Первое свидание»: «возьму всего одну картошку»."
+  },
+  {
+    "id": 86,
+    "block": "characters",
+    "aspect": 0.5625,
+    "type": "image",
+    "file": "works/pervoe-svidanie-lesha.jpg",
+    "poster": "works/pervoe-svidanie-lesha.jpg",
+    "title": "Лёша. Первое свидание",
+    "category": "3D-персонаж",
+    "year": 2026,
+    "desc": "Герой 3D-комедии «Первое свидание»: немой шок в бистро."
   },
   {
     "id": 57,
