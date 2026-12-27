@@ -1932,6 +1932,41 @@ a.shelf-card:hover {
 .g-modal-body h3 { font-family: var(--serif); font-weight: 400; font-size: 24px; line-height: 1.22; }
 .g-modal-price { font-family: var(--serif); font-style: italic; font-size: 28px; color: var(--gold-hi); }
 
+/* Sticky custom pack bar (buy 1 or bundle) */
+.btn-pack.is-added {
+  background: rgba(20, 68, 46, 0.90);
+  border-color: rgba(182, 240, 207, 0.52);
+  color: #dcffe9;
+}
+.pack-bar {
+  position: fixed;
+  left: 50%;
+  bottom: 18px;
+  transform: translate(-50%, 140%);
+  z-index: 95;
+  width: min(960px, calc(100% - 28px));
+  padding: 14px 18px;
+  border-radius: 18px;
+  border: 1px solid var(--gold);
+  background: rgba(18, 15, 22, 0.96);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.72);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  transition: transform 0.28s var(--ease);
+}
+.pack-bar.is-open { transform: translate(-50%, 0); }
+.pack-info { display: flex; flex-direction: column; gap: 3px; }
+.pack-info strong { font-family: var(--serif); font-size: 18px; font-weight: 400; color: var(--gold-hi); }
+.pack-info span { font-size: 13px; color: var(--ink-soft); }
+.pack-tip { color: #b6f0cf !important; font-weight: 500; }
+.pack-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.pack-actions .btn { min-height: 40px; padding: 0 16px; font-size: 13px; }
+
 /* Unified site footer (1:1 uslugi.html) */
 .s-foot {
   border-top: 1px solid var(--line);
