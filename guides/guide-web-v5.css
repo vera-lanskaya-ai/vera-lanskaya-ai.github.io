@@ -1647,28 +1647,79 @@ a.shelf-card:hover {
 }
 .b-field textarea:focus { border-color: var(--gold); outline: none; }
 
-/* Vitrina gaidy.html */
-.stats-strip {
+/* Vitrina gaidy.html — live editorial hook strip */
+.hook-strip {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 12px;
-  margin-top: 32px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 34px;
 }
-.stat-box {
-  padding: 18px 20px;
-  border-radius: 14px;
-  background: var(--card);
-  border: 1px solid var(--line);
+.hook-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 22px 22px 20px;
+  border-radius: 16px;
+  background:
+    radial-gradient(120% 90% at 0% 0%, rgba(216, 184, 136, 0.10), transparent 58%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.01));
+  border: 1px solid rgba(216, 184, 136, 0.18);
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.24s var(--ease), border-color 0.24s var(--ease), box-shadow 0.24s var(--ease);
 }
-.stat-num {
+.hook-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(216, 184, 136, 0.48);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.36);
+}
+.hook-kicker {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 600;
+}
+.hook-title {
+  font-size: 19px;
+  line-height: 1.25;
+  font-weight: 500;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+.hook-title em {
   font-family: var(--serif);
   font-style: italic;
-  font-size: 28px;
   color: var(--gold-hi);
-  line-height: 1.15;
-  margin-bottom: 4px;
+  font-weight: 400;
 }
-.stat-lbl { font-size: 13px; color: var(--mute); }
+.hook-desc {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--mute);
+  flex: 1;
+}
+.hook-go {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--gold-hi);
+}
+.hook-go span {
+  display: inline-block;
+  transition: transform 0.2s var(--ease);
+}
+.hook-card:hover .hook-go span {
+  transform: translateX(4px);
+}
+@media (max-width: 860px) {
+  .hook-strip { grid-template-columns: 1fr; }
+}
 
 .free-grid {
   display: grid;
